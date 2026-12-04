@@ -41,7 +41,7 @@ def main():
         urls += re.findall(r"<loc>([^<]+)", get(m)); time.sleep(DELAY)
     picked = []
     for u in urls:
-        if "/products/" not in u: continue
+        if "/products/" not in u or "/ar/" in u: continue
         c = cat_of(u.rsplit("/", 1)[-1])
         if c: picked.append((u, c))
     picked = picked[:MAX]
