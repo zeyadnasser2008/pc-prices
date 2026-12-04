@@ -60,7 +60,7 @@ function renderC(){
 $('#budget').value=LS('budget','')||'';$('#budget').oninput=()=>{save('budget',$('#budget').value);renderC()};
 $('#blist').onclick=e=>{const r=e.target.dataset.r;if(r!==undefined){build.splice(+r,1);save('build',build);renderC()}};
 
-fetch('data/pctech.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{data=d;
+fetch('data/pctech.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{d.items=d.items.filter(i=>!i.url.includes('/ar/'));d.count=d.items.length;data=d;
  const old=d.updated&&days(d.updated)>3;
  $('#upd').innerHTML=d.updated?`أسعار PC TECH · ${d.items.length} قطعة<br>آخر تحديث: <b>${when(d.updated)}</b>${old?'<br><span class="warn">البيانات أقدم من 3 أيام، السعر الحقيقي ممكن يكون اتغير</span>':''}<div class="meta">بتتحدث تلقائي مرة كل يوم. السعر النهائي دايما على موقع المحل.</div>`:'لسه مفيش بيانات. التحديث الأول لسه ماحصلش.';
  renderA()}).catch(()=>{$('#upd').textContent='مقدرتش أحمل الأسعار. جرب تاني.';});
