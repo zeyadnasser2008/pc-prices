@@ -1,20 +1,28 @@
 {
  "shop": "PC TECH",
  "site": "https://pctech-eg.com",
- "updated": "2026-12-04T14:25:39Z",
- "count": 530,
+ "updated": "2026-12-05T04:25:01Z",
+ "count": 346,
  "items": [
   {
-   "name": "GIGABYTE GeForce GTX 1660 6GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/products/gigabyte-geforce-gtx-1660-6gb-gddr6",
-   "price": 7899,
+   "name": "SAPPHIRE PULSE RX 7800 XT 16GB GDDR6 | Tray Version",
+   "url": "https://pctech-eg.com/products/sapphire-pulse-rx-7800-xt-16gb",
+   "price": 30999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "EVGA GeForce RTX 3080 FTW3 ULTRA 10GB | Box Version",
+   "url": "https://pctech-eg.com/products/evga-geforce-rtx-3080-ftw3-ultra-10gb-box-version",
+   "price": 30999,
    "cat": "gpu",
    "inStock": true,
    "odd": false
   },
   {
    "name": "GIGABYTE GeForce GTX 1660 6GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-geforce-gtx-1660-6gb-gddr6",
+   "url": "https://pctech-eg.com/products/gigabyte-geforce-gtx-1660-6gb-gddr6",
    "price": 7899,
    "cat": "gpu",
    "inStock": true,
@@ -29,24 +37,8 @@
    "odd": false
   },
   {
-   "name": "EVGA GeForce RTX 3080 Ti FTW3 ULTRA 12GB | Box Version",
-   "url": "https://pctech-eg.com/ar/products/evga-geforce-rtx-3080-ti-ftw3-ultra-12gb-box-version",
-   "price": 34999,
-   "cat": "gpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "EMTEK Dual Fan GeForce RTX 2070 SUPER 8GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/emtek-dual-fan-rtx-2070-super-8gb",
-   "price": 13499,
-   "cat": "gpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "EMTEK Dual Fan GeForce RTX 2070 SUPER 8GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/emtek-dual-fan-rtx-2070-super-8gb",
    "price": 13499,
    "cat": "gpu",
    "inStock": false,
@@ -61,24 +53,8 @@
    "odd": false
   },
   {
-   "name": "ASUS ROG STRIX RTX 2070 8GB | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/asus-rog-strix-rtx-2070-8gb",
-   "price": 13499,
-   "cat": "gpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "ASUS Dual OC GeForce GTX 1660 Ti 6GB | TRAY VERSION",
    "url": "https://pctech-eg.com/products/asus-dual-oc-gtx-1660-ti-6gb",
-   "price": 9249,
-   "cat": "gpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "ASUS Dual OC GeForce GTX 1660 Ti 6GB | TRAY VERSION",
-   "url": "https://pctech-eg.com/ar/products/asus-dual-oc-gtx-1660-ti-6gb",
    "price": 9249,
    "cat": "gpu",
    "inStock": false,
@@ -93,24 +69,8 @@
    "odd": false
   },
   {
-   "name": "ASRock Challenger D RX 6600 XT 8GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/asrock-challenger-d-rx-6600-xt-8gb",
-   "price": 14499,
-   "cat": "gpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 5 PRO 4650G 6-Core 3.7GHz AM4 | TRAY Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-5-pro-4650g-6-core-3-7ghz-am4-tray-version",
-   "price": 5999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 5 PRO 4650G 6-Core 3.7GHz AM4 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-pro-4650g-6-core-3-7ghz-am4-tray-version",
    "price": 5999,
    "cat": "cpu",
    "inStock": true,
@@ -125,24 +85,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 5 3400G 4-Core 3.7GHz AM4 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-3400g-4-core-3-7ghz-am4-tray-version",
-   "price": 4499,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS TUF GAMING B550-PLUS WIFI II AMD B550 Motherboard",
    "url": "https://pctech-eg.com/products/asus-tuf-gaming-b550-plus-wifi-ii-amd-b550-motherboard",
-   "price": 7499,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS TUF GAMING B550-PLUS WIFI II AMD B550 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-tuf-gaming-b550-plus-wifi-ii-amd-b550-motherboard",
    "price": 7499,
    "cat": "mb",
    "inStock": true,
@@ -157,24 +101,8 @@
    "odd": false
   },
   {
-   "name": "GIGABYTE B550M-K AMD B550 AM4 DDR4 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-b550m-k-amd-b550-am4-ddr4-motherboard",
-   "price": 4799,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "GIGABYTE B850M GAMING X WIFI6E AMD AM5 Motherboard",
    "url": "https://pctech-eg.com/products/gigabyte-b850m-gaming-x-wifi6e-amd-am5-motherboard",
-   "price": 9199,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "GIGABYTE B850M GAMING X WIFI6E AMD AM5 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-b850m-gaming-x-wifi6e-amd-am5-motherboard",
    "price": 9199,
    "cat": "mb",
    "inStock": true,
@@ -189,24 +117,8 @@
    "odd": false
   },
   {
-   "name": "GIGABYTE B850 GAMING WIFI6 AMD B850 AM5 DDR5 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-b850-gaming-wifi6-amd-b850-am5-ddr5-motherboard",
-   "price": 8900,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS TUF GAMING B850-PLUS WIFI AMD B850 AM5 Motherboard",
    "url": "https://pctech-eg.com/products/asus-tuf-gaming-b850-plus-wifi-amd-b850-am5-motherboard",
-   "price": 12499,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS TUF GAMING B850-PLUS WIFI AMD B850 AM5 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-tuf-gaming-b850-plus-wifi-amd-b850-am5-motherboard",
    "price": 12499,
    "cat": "mb",
    "inStock": true,
@@ -221,24 +133,8 @@
    "odd": false
   },
   {
-   "name": "ASUS ROG STRIX B850-A GAMING WIFI7 NEO Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-rog-strix-b850-a-gaming-wifi7-neo-motherboard",
-   "price": 15499,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS PRIME B850M-K AMD B850 AM5 DDR5 Motherboard",
    "url": "https://pctech-eg.com/products/asus-prime-b850m-k-amd-b850-am5-ddr5-motherboard",
-   "price": 6999,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS PRIME B850M-K AMD B850 AM5 DDR5 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-b850m-k-amd-b850-am5-ddr5-motherboard",
    "price": 6999,
    "cat": "mb",
    "inStock": true,
@@ -253,24 +149,8 @@
    "odd": false
   },
   {
-   "name": "ASUS PRIME B850M-F WIFI AMD B850 AM5 DDR5 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-b850m-f-wifi-amd-b850-am5-ddr5-motherboard",
-   "price": 6699,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS PRIME B850M-F AMD B850 AM5 DDR5 Motherboard",
    "url": "https://pctech-eg.com/products/asus-prime-b850m-f-amd-b850-am5-ddr5-motherboard",
-   "price": 5699,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS PRIME B850M-F AMD B850 AM5 DDR5 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-b850m-f-amd-b850-am5-ddr5-motherboard",
    "price": 5699,
    "cat": "mb",
    "inStock": true,
@@ -285,24 +165,8 @@
    "odd": false
   },
   {
-   "name": "ASUS PRIME B850M-A CSM AMD B850 AM5 DDR5 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-b850m-a-csm-amd-b850-am5-ddr5-motherboard",
-   "price": 7999,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS PRIME B850M-A WIFI AMD B850 AM5 DDR5 Motherboard",
    "url": "https://pctech-eg.com/products/asus-prime-b850m-a-wifi-amd-b850-am5-ddr5-motherboard",
-   "price": 8999,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS PRIME B850M-A WIFI AMD B850 AM5 DDR5 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-b850m-a-wifi-amd-b850-am5-ddr5-motherboard",
    "price": 8999,
    "cat": "mb",
    "inStock": true,
@@ -317,24 +181,8 @@
    "odd": false
   },
   {
-   "name": "ASUS B850 MAX GAMING WIFI AMD B850 AM5 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-b850-max-gaming-wifi-amd-b850-am5-motherboard",
-   "price": 10899,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS TUF GAMING B650M-E WIFI AMD B650 AM5 Motherboard",
    "url": "https://pctech-eg.com/products/asus-tuf-gaming-b650m-e-wifi-amd-b650-am5-motherboard",
-   "price": 7749,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS TUF GAMING B650M-E WIFI AMD B650 AM5 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-tuf-gaming-b650m-e-wifi-amd-b650-am5-motherboard",
    "price": 7749,
    "cat": "mb",
    "inStock": true,
@@ -349,24 +197,8 @@
    "odd": false
   },
   {
-   "name": "ASUS PRIME B650M-R AMD B650 AM5 DDR5 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-b650m-r-amd-b650-am5-ddr5-motherboard",
-   "price": 5400,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS PRIME A620M-K AMD A620 AM5 DDR5 Motherboard",
    "url": "https://pctech-eg.com/products/asus-prime-a620m-k-amd-a620-am5-ddr5-motherboard",
-   "price": 4399,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS PRIME A620M-K AMD A620 AM5 DDR5 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-a620m-k-amd-a620-am5-ddr5-motherboard",
    "price": 4399,
    "cat": "mb",
    "inStock": true,
@@ -381,24 +213,8 @@
    "odd": false
   },
   {
-   "name": "GIGABYTE B550M DS3H AC R2 AMD AM4 WiFi Motherboard",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-b550m-ds3h-ac-r2-amd-am4-wifi-motherboard",
-   "price": 5899,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "GIGABYTE B550 EAGLE AMD B550 AM4 DDR4 Motherboard",
    "url": "https://pctech-eg.com/products/gigabyte-b550-eagle-amd-b550-am4-ddr4-motherboard",
-   "price": 6899,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "GIGABYTE B550 EAGLE AMD B550 AM4 DDR4 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-b550-eagle-amd-b550-am4-ddr4-motherboard",
    "price": 6899,
    "cat": "mb",
    "inStock": true,
@@ -413,24 +229,8 @@
    "odd": false
   },
   {
-   "name": "ASUS ROG STRIX B550-F GAMING WIFI II AM4 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-rog-strix-b550-f-gaming-wifi-ii-am4-motherboard",
-   "price": 8999,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS PRIME B550M-K AMD B550 AM4 DDR4 Motherboard",
    "url": "https://pctech-eg.com/products/asus-prime-b550m-k-amd-b550-am4-ddr4-motherboard",
-   "price": 4699,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS PRIME B550M-K AMD B550 AM4 DDR4 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-b550m-k-amd-b550-am4-ddr4-motherboard",
    "price": 4699,
    "cat": "mb",
    "inStock": true,
@@ -445,24 +245,8 @@
    "odd": false
   },
   {
-   "name": "ASUS PRIME B550M-K ARGB AMD B550 AM4 DDR4 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-b550m-k-argb-amd-b550-am4-ddr4-motherboard",
-   "price": 4249,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS PRIME B550M-A WIFI II AMD B550 AM4 Motherboard",
    "url": "https://pctech-eg.com/products/asus-prime-b550m-a-wifi-ii-amd-b550-am4-motherboard",
-   "price": 5499,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS PRIME B550M-A WIFI II AMD B550 AM4 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-b550m-a-wifi-ii-amd-b550-am4-motherboard",
    "price": 5499,
    "cat": "mb",
    "inStock": true,
@@ -477,24 +261,8 @@
    "odd": false
   },
   {
-   "name": "ASUS PRIME B550M-A AMD B550 AM4 DDR4 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-b550m-a-amd-b550-am4-ddr4-motherboard",
-   "price": 4999,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS PRIME B450M-K II AMD B450 AM4 DDR4 Motherboard",
    "url": "https://pctech-eg.com/products/asus-prime-b450m-k-ii-amd-b450-am4-ddr4-motherboard",
-   "price": 3799,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS PRIME B450M-K II AMD B450 AM4 DDR4 Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-b450m-k-ii-amd-b450-am4-ddr4-motherboard",
    "price": 3799,
    "cat": "mb",
    "inStock": true,
@@ -509,24 +277,8 @@
    "odd": false
   },
   {
-   "name": "ASUS PRIME A520M-K AMD AM4 Micro-ATX Motherboard",
-   "url": "https://pctech-eg.com/ar/products/asus-prime-a520m-k-amd-am4-micro-atx-motherboard",
-   "price": 3199,
-   "cat": "mb",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 9 9950X3D 16-Core 4.3GHz AM5 | TRAY Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-9-9950x3d-16-core-4-3ghz-am5-tray-version",
-   "price": 33799,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 9 9950X3D 16-Core 4.3GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-9-9950x3d-16-core-4-3ghz-am5-tray-version",
    "price": 33799,
    "cat": "cpu",
    "inStock": true,
@@ -541,24 +293,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 9 9950X3D 16-Core 4.3GHz AM5 | BOX Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-9-9950x3d-16-core-4-3ghz-am5-box-version",
-   "price": 34749,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 9 9950X 16-Core 4.3GHz AM5 | TRAY Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-9-9950x-16-core-4-3ghz-am5-tray-version",
-   "price": 25999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 9 9950X 16-Core 4.3GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-9-9950x-16-core-4-3ghz-am5-tray-version",
    "price": 25999,
    "cat": "cpu",
    "inStock": true,
@@ -573,24 +309,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 9 9900X 12-Core 4.4GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-9-9900x-12-core-4-4ghz-am5-tray-version",
-   "price": 18999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 9 9900X 12-Core 4.4GHz AM5 | BOX Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-9-9900x-12-core-4-4ghz-am5-box-version",
-   "price": 19999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 9 9900X 12-Core 4.4GHz AM5 | BOX Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-9-9900x-12-core-4-4ghz-am5-box-version",
    "price": 19999,
    "cat": "cpu",
    "inStock": true,
@@ -605,24 +325,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 9 5900XT 16-Core 3.3GHz AM4 | BOX Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-9-5900xt-16-core-3-3ghz-am4-box-version",
-   "price": 16999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 9 5950X 16-Core 3.4GHz AM4 | TRAY Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-9-5950x-16-core-3-4ghz-am4-tray-version",
-   "price": 24999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 9 5950X 16-Core 3.4GHz AM4 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-9-5950x-16-core-3-4ghz-am4-tray-version",
    "price": 24999,
    "cat": "cpu",
    "inStock": true,
@@ -637,24 +341,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 7 9850X3D 8-Core 4.7GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-7-9850x3d-8-core-4-7ghz-am5-tray-version",
-   "price": 24999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 7 9800X3D 8-Core 4.7GHz AM5 | TRAY Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-7-9800x3d-8-core-4-7ghz-am5-tray-version",
-   "price": 22399,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 7 9800X3D 8-Core 4.7GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-7-9800x3d-8-core-4-7ghz-am5-tray-version",
    "price": 22399,
    "cat": "cpu",
    "inStock": true,
@@ -669,24 +357,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 7 9800X3D 8-Core 4.7GHz AM5 | BOX Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-7-9800x3d-8-core-4-7ghz-am5-box-version",
-   "price": 23499,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 7 9700X 8-Core 3.8GHz AM5 | TRAY Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-7-9700x-8-core-3-8ghz-am5-tray-version",
-   "price": 13499,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 7 9700X 8-Core 3.8GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-7-9700x-8-core-3-8ghz-am5-tray-version",
    "price": 13499,
    "cat": "cpu",
    "inStock": true,
@@ -701,24 +373,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 7 7800X3D 8-Core 4.2GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-7-7800x3d-8-core-4-2ghz-am5-tray-version",
-   "price": 15999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 7 7700X 8-Core 4.5GHz AM5 | BOX Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-7-7700x-8-core-4-5ghz-am5-box-version",
-   "price": 13799,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 7 7700X 8-Core 4.5GHz AM5 | BOX Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-7-7700x-8-core-4-5ghz-am5-box-version",
    "price": 13799,
    "cat": "cpu",
    "inStock": true,
@@ -733,24 +389,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 7 5700X 8-Core 3.4GHz AM4 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-7-5700x-8-core-3-4ghz-am4-tray-version",
-   "price": 8799,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 7 5700 8-Core 3.7GHz AM4 | TRAY Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-7-5700-8-core-3-7ghz-am4-tray-version",
-   "price": 6999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 7 5700 8-Core 3.7GHz AM4 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-7-5700-8-core-3-7ghz-am4-tray-version",
    "price": 6999,
    "cat": "cpu",
    "inStock": true,
@@ -765,24 +405,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 5 9600X 6-Core 3.9GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-9600x-6-core-3-9ghz-am5-tray-version",
-   "price": 10849,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 5 9600 6-Core 3.8GHz AM5 | BOX Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-5-9600-6-core-3-8ghz-am5-box-version",
-   "price": 10499,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 5 9600 6-Core 3.8GHz AM5 | BOX Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-9600-6-core-3-8ghz-am5-box-version",
    "price": 10499,
    "cat": "cpu",
    "inStock": true,
@@ -797,24 +421,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 5 9500F 6-Core 3.8GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-9500f-6-core-3-8ghz-am5-tray-version",
-   "price": 8999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 5 8400F 6-Core 4.2GHz AM5 | TRAY + FAN Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-5-8400f-6-core-4-2ghz-am5-tray-fan-version",
-   "price": 5499,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 5 8400F 6-Core 4.2GHz AM5 | TRAY + FAN Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-8400f-6-core-4-2ghz-am5-tray-fan-version",
    "price": 5499,
    "cat": "cpu",
    "inStock": true,
@@ -829,24 +437,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 5 7600X 6-Core 4.7GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-7600x-6-core-4-7ghz-am5-tray-version",
-   "price": 8999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 5 7600 6-Core 3.8GHz AM5 | TRAY Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-5-7600-6-core-3-8ghz-am5-tray-version",
-   "price": 7899,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 5 7600 6-Core 3.8GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-7600-6-core-3-8ghz-am5-tray-version",
    "price": 7899,
    "cat": "cpu",
    "inStock": true,
@@ -861,24 +453,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 5 7500X3D 6-Core 4.0GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-7500x3d-6-core-4-0ghz-am5-tray-version",
-   "price": 11749,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 5 7500F 6-Core 3.7GHz AM5 | TRAY Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-5-7500f-6-core-3-7ghz-am5-tray-version",
-   "price": 6849,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 5 7500F 6-Core 3.7GHz AM5 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-7500f-6-core-3-7ghz-am5-tray-version",
    "price": 6849,
    "cat": "cpu",
    "inStock": true,
@@ -893,24 +469,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 5 5600X 6-Core 3.7GHz AM4 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-5600x-6-core-3-7ghz-am4-tray-version",
-   "price": 6999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "AMD Ryzen 5 5600 6-Core 3.5GHz AM4 | MPK Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-5-5600-6-core-3-5ghz-am4-mpk-version",
-   "price": 5999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 5 5600 6-Core 3.5GHz AM4 | MPK Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-5600-6-core-3-5ghz-am4-mpk-version",
    "price": 5999,
    "cat": "cpu",
    "inStock": true,
@@ -925,40 +485,8 @@
    "odd": false
   },
   {
-   "name": "AMD Ryzen 5 5500 6-Core 3.6GHz AM4 | BOX Version",
-   "url": "https://pctech-eg.com/ar/products/amd-ryzen-5-5500-6-core-3-6ghz-am4-box-version",
-   "price": 4699,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "EVGA GeForce RTX 3080 FTW3 ULTRA 10GB | Box Version",
-   "url": "https://pctech-eg.com/products/evga-geforce-rtx-3080-ftw3-ultra-10gb-box-version",
-   "price": 29999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "EVGA GeForce RTX 3080 FTW3 ULTRA 10GB | Box Version",
-   "url": "https://pctech-eg.com/ar/products/evga-geforce-rtx-3080-ftw3-ultra-10gb-box-version",
-   "price": 29999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "GALAX GeForce RTX 3060 12GB GDDR6 Dual Fan | Tray Version",
    "url": "https://pctech-eg.com/products/galax-geforce-rtx-3060-12gb-gddr6-dual-fan-tray-version",
-   "price": 19499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "GALAX GeForce RTX 3060 12GB GDDR6 Dual Fan | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/galax-geforce-rtx-3060-12gb-gddr6-dual-fan-tray-version",
    "price": 19499,
    "cat": "gpu",
    "inStock": true,
@@ -973,24 +501,8 @@
    "odd": false
   },
   {
-   "name": "GALAX GeForce RTX 3060 OC Dual Fan 8GB | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/galax-geforce-rtx-3060-oc-dual-fan-8gb-gddr6",
-   "price": 16999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "COLORFUL NB-V GeForce RTX 2060 6GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/colorful-nb-v-rtx-2060-6gb-dual-fan",
-   "price": 10499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "COLORFUL NB-V GeForce RTX 2060 6GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/colorful-nb-v-rtx-2060-6gb-dual-fan",
    "price": 10499,
    "cat": "gpu",
    "inStock": true,
@@ -1005,24 +517,8 @@
    "odd": false
   },
   {
-   "name": "ASUS KO GeForce RTX 3070 8GB GDDR6 OC | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/asus-ko-geforce-rtx-3070-8gb",
-   "price": 19499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "XFX SWFT 309 Radeon RX 6700 10GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/xfx-swft-309-radeon-rx-6700-10gb",
-   "price": 18999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "XFX SWFT 309 Radeon RX 6700 10GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/xfx-swft-309-radeon-rx-6700-10gb",
    "price": 18999,
    "cat": "gpu",
    "inStock": true,
@@ -1037,24 +533,8 @@
    "odd": false
   },
   {
-   "name": "GIGABYTE GeForce RTX 3080 Gaming OC 12GB GDDR6X | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-geforce-rtx-3080-gaming-oc-12gb-gddr6x-tray-version",
-   "price": 29999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS Dual OC GeForce RTX 3050 8GB Graphics Card | Tray",
    "url": "https://pctech-eg.com/products/asus-dual-oc-rtx-3050-8gb",
-   "price": 14499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS Dual OC GeForce RTX 3050 8GB Graphics Card | Tray",
-   "url": "https://pctech-eg.com/ar/products/asus-dual-oc-rtx-3050-8gb",
    "price": 14499,
    "cat": "gpu",
    "inStock": true,
@@ -1069,24 +549,8 @@
    "odd": false
   },
   {
-   "name": "EVGA GeForce RTX 3060 Ti XC Gaming 8GB | TRAY VERSION",
-   "url": "https://pctech-eg.com/ar/products/evga-geforce-rtx-3060-ti-xc-gaming-8gb-tray-version",
-   "price": 16499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS TUF Gaming GTX 1660 Super 6GB – Tray Version",
    "url": "https://pctech-eg.com/products/asus-tuf-gaming-gtx-1660-super-6gb",
-   "price": 8999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS TUF Gaming GTX 1660 Super 6GB – Tray Version",
-   "url": "https://pctech-eg.com/ar/products/asus-tuf-gaming-gtx-1660-super-6gb",
    "price": 8999,
    "cat": "gpu",
    "inStock": true,
@@ -1101,24 +565,8 @@
    "odd": false
   },
   {
-   "name": "Palit GeForce RTX 3080 Ti GAMEROCK 12GB | TRAY VERSION",
-   "url": "https://pctech-eg.com/ar/products/palit-geforce-rtx-3080-ti-gamerock-12gb-tray-version",
-   "price": 31999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS GeForce RTX™ 3050 LP BRK OC Edition 6GB GDDR6 | TRAY Version",
    "url": "https://pctech-eg.com/products/asus-rtx-3050-lp-brk-oc-6gb",
-   "price": 13499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS GeForce RTX™ 3050 LP BRK OC Edition 6GB GDDR6 | TRAY Version",
-   "url": "https://pctech-eg.com/ar/products/asus-rtx-3050-lp-brk-oc-6gb",
    "price": 13499,
    "cat": "gpu",
    "inStock": true,
@@ -1133,24 +581,8 @@
    "odd": false
   },
   {
-   "name": "EVGA GeForce GTX 1660 XC Dual Fan 6GB | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/evga-gtx-1660-xc-dual-fan-6gb",
-   "price": 7799,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "MSI Gaming X GeForce GTX 1060 6GB | Tray Version",
    "url": "https://pctech-eg.com/products/msi-gaming-x-gtx-1060-6gb",
-   "price": 6999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "MSI Gaming X GeForce GTX 1060 6GB | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/msi-gaming-x-gtx-1060-6gb",
    "price": 6999,
    "cat": "gpu",
    "inStock": true,
@@ -1165,24 +597,8 @@
    "odd": false
   },
   {
-   "name": "GIGABYTE GeForce GTX 1060 WINDFORCE 6GB | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-gtx-1060-windforce-6gb",
-   "price": 6999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "GIGABYTE RTX 3080 VISION OC 10GB GDDR6X | Tray Version",
    "url": "https://pctech-eg.com/products/gigabyte-rtx-3080-vision-oc-10gb",
-   "price": 27999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "GIGABYTE RTX 3080 VISION OC 10GB GDDR6X | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-rtx-3080-vision-oc-10gb",
    "price": 27999,
    "cat": "gpu",
    "inStock": true,
@@ -1197,24 +613,8 @@
    "odd": false
   },
   {
-   "name": "Colorful iGame GTX 1060 6GB GDDR5 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/colorful-igame-gtx-1060-6gb",
-   "price": 6999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "MSI ARMOR GTX 1060 6GB | Tray Version",
    "url": "https://pctech-eg.com/products/msi-gtx-1060-armor-6gb",
-   "price": 6999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "MSI ARMOR GTX 1060 6GB | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/msi-gtx-1060-armor-6gb",
    "price": 6999,
    "cat": "gpu",
    "inStock": true,
@@ -1229,24 +629,8 @@
    "odd": false
   },
   {
-   "name": "PNY GeForce RTX 3050 8GB VERTO Dual Fan GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/pny-geforce-rtx-3050-8gb-verto-dual-fan",
-   "price": 14499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "GIGABYTE AORUS GeForce RTX 3060 Ti Master 8GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/gigabyte-aorus-geforce-rtx-3060-ti-master-8gb-gddr6-graphics-card-tray-version",
-   "price": 19999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "GIGABYTE AORUS GeForce RTX 3060 Ti Master 8GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-aorus-geforce-rtx-3060-ti-master-8gb-gddr6-graphics-card-tray-version",
    "price": 19999,
    "cat": "gpu",
    "inStock": true,
@@ -1261,24 +645,8 @@
    "odd": false
   },
   {
-   "name": "XFX Speedster SWFT 319 RX 6800 16GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/ar/products/xfx-speedster-swft-319-rx-6800-16gb-gddr6-graphics-card",
-   "price": 22999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "PowerColor Red Dragon RX 6800 16GB GDDR6 | Box Version",
    "url": "https://pctech-eg.com/products/powercolor-red-dragon-rx-6800-16gb-gddr6-box-version",
-   "price": 23999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "PowerColor Red Dragon RX 6800 16GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/ar/products/powercolor-red-dragon-rx-6800-16gb-gddr6-box-version",
    "price": 23999,
    "cat": "gpu",
    "inStock": true,
@@ -1293,24 +661,8 @@
    "odd": false
   },
   {
-   "name": "PowerColor Red Devil RX 6800 16GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/ar/products/powercolor-red-devil-rx-6800-16gb-gddr6-graphics-card",
-   "price": 27499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "MSI GAMING X TRIO RX 6800 16GB GDDR6 | Box Version",
    "url": "https://pctech-eg.com/products/msi-gaming-x-trio-rx-6800-16gb-gddr6-box-version",
-   "price": 28499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "MSI GAMING X TRIO RX 6800 16GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/ar/products/msi-gaming-x-trio-rx-6800-16gb-gddr6-box-version",
    "price": 28499,
    "cat": "gpu",
    "inStock": true,
@@ -1325,24 +677,8 @@
    "odd": false
   },
   {
-   "name": "Gigabyte AORUS MASTER RX 6800 16GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-aorus-master-rx-6800-16gb-gddr6-box-version",
-   "price": 28499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS ROG STRIX RX 6800 16GB GDDR6 | Box Version",
    "url": "https://pctech-eg.com/products/asus-rog-strix-rx-6800-16gb-gddr6-box-version",
-   "price": 28499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASUS ROG STRIX RX 6800 16GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/ar/products/asus-rog-strix-rx-6800-16gb-gddr6-box-version",
    "price": 28499,
    "cat": "gpu",
    "inStock": true,
@@ -1357,24 +693,8 @@
    "odd": false
   },
   {
-   "name": "ASRock Challenger Pro RX 6800 16GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/ar/products/asrock-challenger-pro-rx-6800-16gb-gddr6-box-version",
-   "price": 22999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "Gigabyte GAMING OC RX 6800 16GB GDDR6 | Box Version",
    "url": "https://pctech-eg.com/products/gigabyte-gaming-oc-rx-6800-16gb-gddr6-box-version",
-   "price": 22999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "Gigabyte GAMING OC RX 6800 16GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-gaming-oc-rx-6800-16gb-gddr6-box-version",
    "price": 22999,
    "cat": "gpu",
    "inStock": true,
@@ -1389,24 +709,8 @@
    "odd": false
   },
   {
-   "name": "Gigabyte GAMING OC RX 6800 XT 16GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-gaming-oc-rx-6800-xt-16gb-gddr6-box-version",
-   "price": 29999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASRock Taichi X RX 6800 XT 16GB GDDR6 | Box Version",
    "url": "https://pctech-eg.com/products/asrock-taichi-x-rx-6800-xt-16gb-gddr6-box-version",
-   "price": 31499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASRock Taichi X RX 6800 XT 16GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/ar/products/asrock-taichi-x-rx-6800-xt-16gb-gddr6-box-version",
    "price": 31499,
    "cat": "gpu",
    "inStock": true,
@@ -1421,24 +725,8 @@
    "odd": false
   },
   {
-   "name": "GALAX GTX 1660 SUPER DUAL 6GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/galax-gtx-1660-super-dual-6gb-gddr6-tray-version",
-   "price": 8799,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "MSI GeForce RTX 3070 VENTUS 2X 8GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-ventus-2x-8gb-gddr6-tray-version-2",
-   "price": 17499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "MSI GeForce RTX 3070 VENTUS 2X 8GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/msi-geforce-rtx-3070-ventus-2x-8gb-gddr6-tray-version-2",
    "price": 17499,
    "cat": "gpu",
    "inStock": true,
@@ -1453,24 +741,8 @@
    "odd": false
   },
   {
-   "name": "INNO3D RTX 2060 DUAL 2X 6GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/inno3d-rtx-2060-dual-2x-6gb-gddr6-tray-version",
-   "price": 9999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "GIGABYTE RTX 2060 OC 6GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/gigabyte-rtx-2060-oc-6gb-gddr6-tray-version",
-   "price": 10499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "GIGABYTE RTX 2060 OC 6GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-rtx-2060-oc-6gb-gddr6-tray-version",
    "price": 10499,
    "cat": "gpu",
    "inStock": true,
@@ -1485,24 +757,8 @@
    "odd": false
   },
   {
-   "name": "ZOTAC GTX 1080 Ti 11GB GDDR5X | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/zotac-gtx-1080-ti-11gb-gddr5x-graphics-card",
-   "price": 11799,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ZOTAC RTX 2070 SUPER MINI 8GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/zotac-mini-rtx-2070-super-8gb-gddr6-tray-version",
-   "price": 13499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ZOTAC RTX 2070 SUPER MINI 8GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/zotac-mini-rtx-2070-super-8gb-gddr6-tray-version",
    "price": 13499,
    "cat": "gpu",
    "inStock": true,
@@ -1517,24 +773,8 @@
    "odd": false
   },
   {
-   "name": "ASUS Dual EVO RTX 2080 SUPER 8GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/asus-dual-evo-rtx-2080-super-8gb-gddr6-tray-version",
-   "price": 15999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASRock Taichi X RX 6800 XT 16GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/asrock-taichi-x-rx-6800-xt-16gb-gddr6-tray-version",
-   "price": 30999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "ASRock Taichi X RX 6800 XT 16GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/asrock-taichi-x-rx-6800-xt-16gb-gddr6-tray-version",
    "price": 30999,
    "cat": "gpu",
    "inStock": true,
@@ -1549,24 +789,8 @@
    "odd": false
   },
   {
-   "name": "MSI GeForce RTX 3050 VENTUS 2X 8G OC | TRAY VERSION",
-   "url": "https://pctech-eg.com/ar/products/msi-ventus-rtx-3050-8gb",
-   "price": 14499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "GIGABYTE RTX 3080 GAMING OC 10GB GDDR6X | Tray Version",
    "url": "https://pctech-eg.com/products/gigabyte-rtx-3080-gaming-oc-10gb",
-   "price": 26499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "GIGABYTE RTX 3080 GAMING OC 10GB GDDR6X | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-rtx-3080-gaming-oc-10gb",
    "price": 26499,
    "cat": "gpu",
    "inStock": true,
@@ -1581,24 +805,8 @@
    "odd": false
   },
   {
-   "name": "GIGABYTE GTX 1060 WINDFORCE OC 3GB GDDR5 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-gtx-1060-windforce-oc-3gb",
-   "price": 4999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "Palit GeForce RTX 2060 Dual 12GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/palit-dual-oc-rtx-2060-12gb",
-   "price": 14499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "Palit GeForce RTX 2060 Dual 12GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/palit-dual-oc-rtx-2060-12gb",
    "price": 14499,
    "cat": "gpu",
    "inStock": true,
@@ -1613,24 +821,8 @@
    "odd": false
   },
   {
-   "name": "GALAX GeForce GTX 1660 Dual Fan 6GB GDDR5 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/galax-gtx-1660-dual-fan-6gb",
-   "price": 7499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "EMTEK HV Black Monster GeForce RTX 3070 8GB GDDR6 OC | Tray Version",
    "url": "https://pctech-eg.com/products/emtek-hv-black-monster-rtx-3070-8gb",
-   "price": 18499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "EMTEK HV Black Monster GeForce RTX 3070 8GB GDDR6 OC | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/emtek-hv-black-monster-rtx-3070-8gb",
    "price": 18499,
    "cat": "gpu",
    "inStock": true,
@@ -1645,24 +837,8 @@
    "odd": false
   },
   {
-   "name": "ASRock Challenger D Radeon RX 5700 8GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/asrock-challenger-d-rx-5700-8gb",
-   "price": 10499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "XPG LEVANTE II 360M White ARGB 360mm Liquid CPU Cooler",
    "url": "https://pctech-eg.com/products/xpg-levante-ii-360m-white-argb-360mm-liquid-cpu-cooler",
-   "price": 4950,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "XPG LEVANTE II 360M White ARGB 360mm Liquid CPU Cooler",
-   "url": "https://pctech-eg.com/ar/products/xpg-levante-ii-360m-white-argb-360mm-liquid-cpu-cooler",
    "price": 4950,
    "cat": "cool",
    "inStock": false,
@@ -1677,24 +853,8 @@
    "odd": false
   },
   {
-   "name": "XPG GAMMIX D20 8GB 3200MHz DDR4 Gaming RAM",
-   "url": "https://pctech-eg.com/ar/products/xpg-gammix-d20-8gb-3200mhz-ddr4-gaming-ram",
-   "price": 3250,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "XIGMATEK Neon Aqua 240 ARGB AIO LIQUID CPU COOLER",
    "url": "https://pctech-eg.com/products/xigmatek-neon-aqua-240-argb-aio-liquid-cpu-cooler",
-   "price": 4250,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "XIGMATEK Neon Aqua 240 ARGB AIO LIQUID CPU COOLER",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-neon-aqua-240-argb-aio-liquid-cpu-cooler",
    "price": 4250,
    "cat": "cool",
    "inStock": false,
@@ -1709,24 +869,8 @@
    "odd": false
   },
   {
-   "name": "XIGMATEK Liquid Liquid Killer X 240 AIO",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-liquid-liquid-killer-x-240-aio",
-   "price": 3699,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "XIGMATEK LK PRO DIGITAL 360M ARGB Liquid CPU Cooler",
    "url": "https://pctech-eg.com/products/xigmatek-lk-pro-digital-360m-argb-liquid-cpu-cooler",
-   "price": 3699,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "XIGMATEK LK PRO DIGITAL 360M ARGB Liquid CPU Cooler",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-lk-pro-digital-360m-argb-liquid-cpu-cooler",
    "price": 3699,
    "cat": "cool",
    "inStock": false,
@@ -1741,24 +885,8 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Liquid Killer X 360 Arctic Argb Aio Liquid Cpu Cooler",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-liquid-killer-x-360-arctic-argb-aio-liquid-cpu-cooler",
-   "price": 5099,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Xigmatek Liquid Killer X 240 Arctic ARGB AIO Liquid CPU Cooler",
    "url": "https://pctech-eg.com/products/xigmatek-liquid-killer-x-240-arctic-argb-aio-liquid-cpu-cooler",
-   "price": 3799,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xigmatek Liquid Killer X 240 Arctic ARGB AIO Liquid CPU Cooler",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-liquid-killer-x-240-arctic-argb-aio-liquid-cpu-cooler",
    "price": 3799,
    "cat": "cool",
    "inStock": false,
@@ -1773,24 +901,8 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Liquid Killer X 360 ARGB AIO Liquid CPU Cooler",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-liquid-killer-x-360-argb-aio-liquid-cpu-cooler",
-   "price": 3999,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "XIGMATEK LIQUID COOLER NEON AQUA 360 PUMP ARGB AIO",
    "url": "https://pctech-eg.com/products/xigmatek-liquid-cooler-neon-aqua-360-pump-argb-aio",
-   "price": 6000,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "XIGMATEK LIQUID COOLER NEON AQUA 360 PUMP ARGB AIO",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-liquid-cooler-neon-aqua-360-pump-argb-aio",
    "price": 6000,
    "cat": "cool",
    "inStock": false,
@@ -1805,24 +917,8 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Fenix II 360 Argb Aio Liquid Cpu Cooler",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-fenix-ii-360-argb-aio-liquid-cpu-cooler",
-   "price": 3399,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "XIGMATEK AIR KILLER PRO ARCTIC ARGB AIR CPU Cooler",
    "url": "https://pctech-eg.com/products/xigmatek-air-killer-pro-arctic-argb-air-cpu-cooler",
-   "price": 1400,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "XIGMATEK AIR KILLER PRO ARCTIC ARGB AIR CPU Cooler",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-air-killer-pro-arctic-argb-air-cpu-cooler",
    "price": 1400,
    "cat": "cool",
    "inStock": false,
@@ -1837,24 +933,8 @@
    "odd": false
   },
   {
-   "name": "RYZEN 5 8400F – PALIT GAME ROCK RTX 3080 TI 12GB ASUS PRIME B650M R – CRUCIAL 2X16GB 5600MHZ – XIGMATEK PRIME 750W 80+GOLD – ANTEC C5 ARGB SUPER MID TOWER – LEQUED COOLER ASUS TUF LC360 ARGB",
-   "url": "https://pctech-eg.com/ar/products/ryzen-5-8400f-palit-game-rock-rtx-3080-ti-12gb-asus-prime-b650m-r-crucial-2x16gb-5600mhz-xigmatek-prime-750w-80gold-antec-c5-argb-super-mid-tower-lequed-cooler-asus-tuf-lc360-argb",
-   "price": 46899,
-   "cat": "gpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "RYZEN 5 3600 CPU – ZOTAC TWIN EDGE RTX 2060 6GB VGA MSI A520M A PRO MOTHERBOARD – TWINMOS 8GB 3200MHZ RAM DAHUA C800A 128GB SSD – XIGMATEK SKY II WAVE CASE + PSU 550W",
    "url": "https://pctech-eg.com/products/ryzen-5-3600-cpu-zotac-twin-edge-rtx-2060-6gb-vga-msi-a520m-a-pro-motherboard-twinmos-8gb-3200mhz-ram-dahua-c800a-128gb-ssd-xigmatek-sky-ii-wave-case-psu-550w",
-   "price": 17249,
-   "cat": "gpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "RYZEN 5 3600 CPU – ZOTAC TWIN EDGE RTX 2060 6GB VGA MSI A520M A PRO MOTHERBOARD – TWINMOS 8GB 3200MHZ RAM DAHUA C800A 128GB SSD – XIGMATEK SKY II WAVE CASE + PSU 550W",
-   "url": "https://pctech-eg.com/ar/products/ryzen-5-3600-cpu-zotac-twin-edge-rtx-2060-6gb-vga-msi-a520m-a-pro-motherboard-twinmos-8gb-3200mhz-ram-dahua-c800a-128gb-ssd-xigmatek-sky-ii-wave-case-psu-550w",
    "price": 17249,
    "cat": "gpu",
    "inStock": false,
@@ -1869,24 +949,8 @@
    "odd": false
   },
   {
-   "name": "Patriot Viper Steel RGB 16GB 3200MHz DDR4 Gaming RAM – CL16 Desktop Memory",
-   "url": "https://pctech-eg.com/ar/products/patriot-viper-steel-rgb-16gb-3200mhz-ddr4-gaming-ram-cl16-desktop-memory",
-   "price": 6799,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Patriot Viper Steel 16GB DDR4 3200MHz Desktop RAM",
    "url": "https://pctech-eg.com/products/patriot-viper-steel-16gb-ddr4-3200mhz-desktop-ram",
-   "price": 5999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Patriot Viper Steel 16GB DDR4 3200MHz Desktop RAM",
-   "url": "https://pctech-eg.com/ar/products/patriot-viper-steel-16gb-ddr4-3200mhz-desktop-ram",
    "price": 5999,
    "cat": "ram",
    "inStock": false,
@@ -1901,24 +965,8 @@
    "odd": false
   },
   {
-   "name": "Patriot Viper 16GB (2x8GB) 3200MHz DDR4 Gaming RAM Kit",
-   "url": "https://pctech-eg.com/ar/products/patriot-viper-16gb-2x8gb-3200mhz-ddr4-gaming-ram-kit",
-   "price": 5999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Kingston Fury Beast 8 GB 3200 MHz DDR4 CL16 | TRAY",
    "url": "https://pctech-eg.com/products/kingston-fury-beast-8-gb-3200-mhz-ddr4-cl16-tray",
-   "price": 2750,
-   "cat": "cpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Kingston Fury Beast 8 GB 3200 MHz DDR4 CL16 | TRAY",
-   "url": "https://pctech-eg.com/ar/products/kingston-fury-beast-8-gb-3200-mhz-ddr4-cl16-tray",
    "price": 2750,
    "cat": "cpu",
    "inStock": false,
@@ -1933,24 +981,8 @@
    "odd": false
   },
   {
-   "name": "Kingston FURY Beast 16GB 3200MHz DDR4 Desktop RAM  | TRAY VERSION",
-   "url": "https://pctech-eg.com/ar/products/kingston-fury-beast-16gb-3200mhz-ddr4-desktop-ram-tray-version",
-   "price": 5750,
-   "cat": "cpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "HIKVISION Desire 512GB SATA III 2.5″ SSD",
    "url": "https://pctech-eg.com/products/hikvision-desire-512gb-sata-iii-2-5-ssd",
-   "price": 3299,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "HIKVISION Desire 512GB SATA III 2.5″ SSD",
-   "url": "https://pctech-eg.com/ar/products/hikvision-desire-512gb-sata-iii-2-5-ssd",
    "price": 3299,
    "cat": "ssd",
    "inStock": false,
@@ -1965,24 +997,8 @@
    "odd": false
   },
   {
-   "name": "G.SKILL Aegis 32GB (2×16GB) DDR4 3200MHz CL16 Desktop Memory Kit",
-   "url": "https://pctech-eg.com/ar/products/g-skill-aegis-32gb-2x16gb-ddr4-3200mhz-cl16-desktop-memory-kit",
-   "price": 9999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "DeepCool GAMMAXX 400 PRO AIR CPU Cooler",
    "url": "https://pctech-eg.com/products/deepcool-gammaxx-400-pro-air-cpu-cooler",
-   "price": 1299,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "DeepCool GAMMAXX 400 PRO AIR CPU Cooler",
-   "url": "https://pctech-eg.com/ar/products/deepcool-gammaxx-400-pro-air-cpu-cooler",
    "price": 1299,
    "cat": "cool",
    "inStock": false,
@@ -1997,24 +1013,8 @@
    "odd": false
   },
   {
-   "name": "CUSU RGB 16GB DDR4 3200MHz Desktop RAM",
-   "url": "https://pctech-eg.com/ar/products/cusu-rgb-16gb-ddr4-3200mhz-desktop-ram",
-   "price": 5999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "APNX LC1 LCD 360 Black Liquid CPU Cooler",
    "url": "https://pctech-eg.com/products/apnx-lc1-lcd-360-black-liquid-cpu-cooler",
-   "price": 6000,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "APNX LC1 LCD 360 Black Liquid CPU Cooler",
-   "url": "https://pctech-eg.com/ar/products/apnx-lc1-lcd-360-black-liquid-cpu-cooler",
    "price": 6000,
    "cat": "cool",
    "inStock": false,
@@ -2029,24 +1029,8 @@
    "odd": false
   },
   {
-   "name": "APNX LC1 LCD 360 White Liquid CPU Cooler",
-   "url": "https://pctech-eg.com/ar/products/apnx-lc1-lcd-360-white-liquid-cpu-cooler",
-   "price": 6300,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "ANTEC A660 RGB DUAL TOWER CPU AIR COOLER",
    "url": "https://pctech-eg.com/products/antec-a660-rgb-dual-tower-cpu-air-cooler",
-   "price": 2399,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "ANTEC A660 RGB DUAL TOWER CPU AIR COOLER",
-   "url": "https://pctech-eg.com/ar/products/antec-a660-rgb-dual-tower-cpu-air-cooler",
    "price": 2399,
    "cat": "cool",
    "inStock": false,
@@ -2061,24 +1045,8 @@
    "odd": false
   },
   {
-   "name": "Acer HT100 16GB 3600MHz DDR4 Desktop RAM",
-   "url": "https://pctech-eg.com/ar/products/acer-ht100-16gb-3600mhz-ddr4-desktop-ram",
-   "price": 5999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "DARK FLASH C280 E-ATX Full Tower PC Case with High Airflow Design",
    "url": "https://pctech-eg.com/products/dark-flash-c280-e-atx-full-tower-pc-case-with-high-airflow-design",
-   "price": 4999,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "DARK FLASH C280 E-ATX Full Tower PC Case with High Airflow Design",
-   "url": "https://pctech-eg.com/ar/products/dark-flash-c280-e-atx-full-tower-pc-case-with-high-airflow-design",
    "price": 4999,
    "cat": "case",
    "inStock": false,
@@ -2093,24 +1061,8 @@
    "odd": false
   },
   {
-   "name": "ANTEC NX360 ELITE 4FAN ARGB + PSU ATOM V450",
-   "url": "https://pctech-eg.com/ar/products/antec-nx360-elite-4fan-argb-psu-atom-v450",
-   "price": 2449,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Antec AX65 Gaming Case with 4x ARGB Fans + 450W Antec Atom Power Supply",
    "url": "https://pctech-eg.com/products/antec-ax65-gaming-case-with-4x-argb-fans-450w-antec-atom-power-supply",
-   "price": 2750,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Antec AX65 Gaming Case with 4x ARGB Fans + 450W Antec Atom Power Supply",
-   "url": "https://pctech-eg.com/ar/products/antec-ax65-gaming-case-with-4x-argb-fans-450w-antec-atom-power-supply",
    "price": 2750,
    "cat": "psu",
    "inStock": false,
@@ -2125,24 +1077,8 @@
    "odd": false
   },
   {
-   "name": "XIGMATEK Phantom 4-FAN Argb Mid Tower Case",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-phantom-4-fan-argb-mid-tower-case",
-   "price": 2555,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Xigmatek Master X II ARGB With X-Power 600W 80+ White Super Tower Case",
    "url": "https://pctech-eg.com/products/xigmatek-master-x-ii-argb-with-x-power-600w-80-white-super-tower-case",
-   "price": 4049,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xigmatek Master X II ARGB With X-Power 600W 80+ White Super Tower Case",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-master-x-ii-argb-with-x-power-600w-80-white-super-tower-case",
    "price": 4049,
    "cat": "case",
    "inStock": false,
@@ -2157,24 +1093,8 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Moon Knight + H-Power 500W Mid Tower Case",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-moon-knight-h-power-500w-mid-tower-case",
-   "price": 3800,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Xigmatek Hero II Air ARGB + X- Power 600W 80+ White Mid Tower Case",
    "url": "https://pctech-eg.com/products/xigmatek-hero-ii-air-argb-x-power-600w-80-white-mid-tower-case",
-   "price": 3099,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xigmatek Hero II Air ARGB + X- Power 600W 80+ White Mid Tower Case",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-hero-ii-air-argb-x-power-600w-80-white-mid-tower-case",
    "price": 3099,
    "cat": "case",
    "inStock": false,
@@ -2189,24 +1109,8 @@
    "odd": false
   },
   {
-   "name": "XIGMATEK Endorphin Ultra 5-FAN Argb Mid Tower Case With Type-C Port",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-endorphin-ultra-5-fan-argb-mid-tower-case-with-type-c-port",
-   "price": 3650,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Xigmatek Cubi M ARGB +PSU 600W Mid Tower Case",
    "url": "https://pctech-eg.com/products/xigmatek-cubi-m-argb-psu-600w-mid-tower-case",
-   "price": 3899,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xigmatek Cubi M ARGB +PSU 600W Mid Tower Case",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-cubi-m-argb-psu-600w-mid-tower-case",
    "price": 3899,
    "cat": "psu",
    "inStock": false,
@@ -2221,24 +1125,8 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Aquarius Pro Black with 7 RGB Fan",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-aquarius-pro-black-with-7-rgb-fan",
-   "price": 4500,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Xigmatek Blade Fixed RGB Mid Tower Case",
    "url": "https://pctech-eg.com/products/xigmatek-blade-fixed-rgb-mid-tower-case",
-   "price": 1350,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xigmatek Blade Fixed RGB Mid Tower Case",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-blade-fixed-rgb-mid-tower-case",
    "price": 1350,
    "cat": "case",
    "inStock": false,
@@ -2253,24 +1141,8 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Blast ARGB + X-Power 600W 80 Plus White Mid Tower Case",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-blast-argb-x-power-600w-80-plus-white-mid-tower-case",
-   "price": 3899,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Xigmatek Blast ARGB + X-Power 700W 80 Plus White Mid Tower Case",
    "url": "https://pctech-eg.com/products/xigmatek-blast-argb-x-power-700w-80-plus-white-mid-tower-case",
-   "price": 4399,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xigmatek Blast ARGB + X-Power 700W 80 Plus White Mid Tower Case",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-blast-argb-x-power-700w-80-plus-white-mid-tower-case",
    "price": 4399,
    "cat": "psu",
    "inStock": false,
@@ -2285,24 +1157,8 @@
    "odd": false
   },
   {
-   "name": "XIGMATEK Aquarius Pro Arctic MID-TOWER Gaming Case",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-aquarius-pro-arctic-mid-tower-gaming-case",
-   "price": 4750,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "XIGMATEK Aqua M 5-FAN Argb Micro Tower Case",
    "url": "https://pctech-eg.com/products/xigmatek-aqua-m-5-fan-argb-micro-tower-case",
-   "price": 4299,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "XIGMATEK Aqua M 5-FAN Argb Micro Tower Case",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-aqua-m-5-fan-argb-micro-tower-case",
    "price": 4299,
    "cat": "case",
    "inStock": false,
@@ -2317,24 +1173,8 @@
    "odd": false
   },
   {
-   "name": "GIGABYTE C102 Glass Gaming Case – Tempered Glass Mid-Tower Chassis",
-   "url": "https://pctech-eg.com/ar/products/gigabyte-c102-glass-gaming-case-tempered-glass-mid-tower-chassis",
-   "price": 2299,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Deepcool MATREXX 40 3FS 3RGB Fan Mid Tower Case",
    "url": "https://pctech-eg.com/products/deepcool-matrexx-40-3fs-3rgb-fan-mid-tower-case",
-   "price": 2250,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Deepcool MATREXX 40 3FS 3RGB Fan Mid Tower Case",
-   "url": "https://pctech-eg.com/ar/products/deepcool-matrexx-40-3fs-3rgb-fan-mid-tower-case",
    "price": 2250,
    "cat": "case",
    "inStock": false,
@@ -2349,24 +1189,8 @@
    "odd": false
   },
   {
-   "name": "DarkFlash Gale DF140 Black EATX Full Tower Case, Mesh Front Panel and Tempered Glass",
-   "url": "https://pctech-eg.com/ar/products/darkflash-gale-df140-black-eatx-full-tower-case-mesh-front-panel-and-tempered-glass",
-   "price": 2499,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Darkflash DS900 White Case with Aigo AT750 750W 80+ Bronze PSU",
    "url": "https://pctech-eg.com/products/darkflash-ds900-white-case-with-aigo-at750-750w-80-bronze-psu",
-   "price": 5199,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Darkflash DS900 White Case with Aigo AT750 750W 80+ Bronze PSU",
-   "url": "https://pctech-eg.com/ar/products/darkflash-ds900-white-case-with-aigo-at750-750w-80-bronze-psu",
    "price": 5199,
    "cat": "psu",
    "inStock": false,
@@ -2381,24 +1205,8 @@
    "odd": false
   },
   {
-   "name": "DarkFlash DS900 Mesh PC Case with 750W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/ar/products/darkflash-ds900-mesh-pc-case-with-750w-80-bronze-power-supply",
-   "price": 4749,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Darkflash DS900 Black Case with Aigo AT750 750W 80+ Bronze PSU",
    "url": "https://pctech-eg.com/products/darkflash-ds900-black-case-with-aigo-at750-750w-80-bronze-psu",
-   "price": 4999,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Darkflash DS900 Black Case with Aigo AT750 750W 80+ Bronze PSU",
-   "url": "https://pctech-eg.com/ar/products/darkflash-ds900-black-case-with-aigo-at750-750w-80-bronze-psu",
    "price": 4999,
    "cat": "psu",
    "inStock": false,
@@ -2413,24 +1221,8 @@
    "odd": false
   },
   {
-   "name": "Darkflash DRX90 White PC Case with Aigo AT650 650W 80+ Bronze PSU",
-   "url": "https://pctech-eg.com/ar/products/darkflash-drx90-white-pc-case-with-aigo-at650-650w-80-bronze-psu",
-   "price": 3799,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Darkflash DRX90 White Case with Aigo AT750 750W 80+ Bronze PSU",
    "url": "https://pctech-eg.com/products/darkflash-drx90-white-case-with-aigo-at750-750w-80-bronze-psu",
-   "price": 3999,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Darkflash DRX90 White Case with Aigo AT750 750W 80+ Bronze PSU",
-   "url": "https://pctech-eg.com/ar/products/darkflash-drx90-white-case-with-aigo-at750-750w-80-bronze-psu",
    "price": 3999,
    "cat": "psu",
    "inStock": false,
@@ -2445,24 +1237,8 @@
    "odd": false
   },
   {
-   "name": "DarkFlash DRX90 750W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/ar/products/darkflash-drx90-750w-80-bronze-power-supply",
-   "price": 4799,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Darkflash DK361 White ATX CASE WITH 4 ARGB FANS",
    "url": "https://pctech-eg.com/products/darkflash-dk361-white-atx-case-with-4-argb-fans",
-   "price": 2899,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Darkflash DK361 White ATX CASE WITH 4 ARGB FANS",
-   "url": "https://pctech-eg.com/ar/products/darkflash-dk361-white-atx-case-with-4-argb-fans",
    "price": 2899,
    "cat": "case",
    "inStock": false,
@@ -2477,24 +1253,8 @@
    "odd": false
   },
   {
-   "name": "DarkFlash DK260 Air Tempered Glass ARGB + Psu 650W",
-   "url": "https://pctech-eg.com/ar/products/darkflash-dk260-air-tempered-glass-argb-psu-650w",
-   "price": 3750,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "DarkFlash C365 Mesh PC Case with 650W 80+ Bronze Power Supply",
    "url": "https://pctech-eg.com/products/darkflash-c365-mesh-pc-case-with-650w-80-bronze-power-supply",
-   "price": 3599,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "DarkFlash C365 Mesh PC Case with 650W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/ar/products/darkflash-c365-mesh-pc-case-with-650w-80-bronze-power-supply",
    "price": 3599,
    "cat": "psu",
    "inStock": false,
@@ -2509,24 +1269,8 @@
    "odd": false
   },
   {
-   "name": "DarkFlash C365 Gaming Case with GP650W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/ar/products/darkflash-c365-gaming-case-with-gp650w-80-bronze-power-supply",
-   "price": 3699,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Darkflash A290 ATX White Gaming Computer Case",
    "url": "https://pctech-eg.com/products/darkflash-a290-atx-white-gaming-computer-case",
-   "price": 2299,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Darkflash A290 ATX White Gaming Computer Case",
-   "url": "https://pctech-eg.com/ar/products/darkflash-a290-atx-white-gaming-computer-case",
    "price": 2299,
    "cat": "case",
    "inStock": false,
@@ -2541,24 +1285,8 @@
    "odd": false
   },
   {
-   "name": "DarkFlash A305 + 650W 80+ Bronze PSU Mid‑Tower Mesh Case",
-   "url": "https://pctech-eg.com/ar/products/darkflash-a305-650w-80-bronze-psu-mid-tower-mesh-case",
-   "price": 3499,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Darkflash A290 ATX Gaming Computer Case",
    "url": "https://pctech-eg.com/products/darkflash-a290-atx-gaming-computer-case",
-   "price": 2199,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Darkflash A290 ATX Gaming Computer Case",
-   "url": "https://pctech-eg.com/ar/products/darkflash-a290-atx-gaming-computer-case",
    "price": 2199,
    "cat": "case",
    "inStock": false,
@@ -2573,24 +1301,8 @@
    "odd": false
   },
   {
-   "name": "Darkflash A290 ATX Gaming Computer Case + Psu 650W",
-   "url": "https://pctech-eg.com/ar/products/darkflash-a290-atx-gaming-computer-case-psu-650w",
-   "price": 2999,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "CASE MSI FORGE 100R",
    "url": "https://pctech-eg.com/products/case-msi-forge-100r",
-   "price": 1600,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "CASE MSI FORGE 100R",
-   "url": "https://pctech-eg.com/ar/products/case-msi-forge-100r",
    "price": 1600,
    "cat": "case",
    "inStock": false,
@@ -2605,24 +1317,8 @@
    "odd": false
   },
   {
-   "name": "ARKTEK AK-I1107 CASE 4 Fan ARGB PSU 650W",
-   "url": "https://pctech-eg.com/ar/products/arktek-ak-i1107-case-4-fan-argb-psu-650w",
-   "price": 3199,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "ARKTEK G-13 FAN CASE ARGB PSU 600W",
    "url": "https://pctech-eg.com/products/arktek-g-13-fan-case-argb-psu-600w",
-   "price": 2999,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "ARKTEK G-13 FAN CASE ARGB PSU 600W",
-   "url": "https://pctech-eg.com/ar/products/arktek-g-13-fan-case-argb-psu-600w",
    "price": 2999,
    "cat": "psu",
    "inStock": false,
@@ -2637,24 +1333,8 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Hero II 600W Power Supply",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-hero-ii-600w-power-supply",
-   "price": 3199,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "DarkFlash DRX90 650W 80+ Bronze Power Supply",
    "url": "https://pctech-eg.com/products/darkflash-drx90-650w-80-bronze-power-supply",
-   "price": 3999,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "DarkFlash DRX90 650W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/ar/products/darkflash-drx90-650w-80-bronze-power-supply",
    "price": 3999,
    "cat": "psu",
    "inStock": false,
@@ -2669,24 +1349,8 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Sky II Wave 550W Power Supply",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-sky-ii-wave-550w-power-supply",
-   "price": 2649,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Xigmatek Sky II 600W Power Supply",
    "url": "https://pctech-eg.com/products/xigmatek-sky-ii-600w-power-supply",
-   "price": 2849,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xigmatek Sky II 600W Power Supply",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-sky-ii-600w-power-supply",
    "price": 2849,
    "cat": "psu",
    "inStock": false,
@@ -2701,24 +1365,8 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Osiris 750W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-osiris-750w-80-bronze-power-supply",
-   "price": 4299,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Xigmatek Crystal Storm 750W Bronze Power Supply",
    "url": "https://pctech-eg.com/products/xigmatek-crystal-storm-750w-bronze-power-supply",
-   "price": 5299,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xigmatek Crystal Storm 750W Bronze Power Supply",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-crystal-storm-750w-bronze-power-supply",
    "price": 5299,
    "cat": "psu",
    "inStock": false,
@@ -2733,24 +1381,8 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Hero II 750W Bronze Power Supply",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-hero-ii-750w-bronze-power-supply",
-   "price": 3699,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Xigmatek Blast 750W 80+ Bronze Power Supply",
    "url": "https://pctech-eg.com/products/xigmatek-blast-750w-80-bronze-power-supply",
-   "price": 4399,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xigmatek Blast 750W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-blast-750w-80-bronze-power-supply",
    "price": 4399,
    "cat": "psu",
    "inStock": false,
@@ -2765,24 +1397,8 @@
    "odd": false
   },
   {
-   "name": "XIGMATEK SKY M Fixed RGB Case with 600W Power Supply",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-sky-m-fixed-rgb-case-with-600w-power-supply",
-   "price": 2399,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "AEROCOOL ASTRO 12 Pro 3×120mm RGB Case Fan Kit",
    "url": "https://pctech-eg.com/products/aerocool-astro-12-pro-3x120mm-rgb-case-fan-kit",
-   "price": 950,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "AEROCOOL ASTRO 12 Pro 3×120mm RGB Case Fan Kit",
-   "url": "https://pctech-eg.com/ar/products/aerocool-astro-12-pro-3x120mm-rgb-case-fan-kit",
    "price": 950,
    "cat": "case",
    "inStock": false,
@@ -2797,24 +1413,8 @@
    "odd": false
   },
   {
-   "name": "AEROCOOL DUO 12 Pro 3×120mm ARGB Case Fan Kit",
-   "url": "https://pctech-eg.com/ar/products/aerocool-duo-12-pro-3x120mm-argb-case-fan-kit",
-   "price": 850,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "AEROCOOL Icicle Dual Tower ARGB CPU Air Cooler",
    "url": "https://pctech-eg.com/products/aerocool-icicle-dual-tower-argb-cpu-air-cooler",
-   "price": 2000,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "AEROCOOL Icicle Dual Tower ARGB CPU Air Cooler",
-   "url": "https://pctech-eg.com/ar/products/aerocool-icicle-dual-tower-argb-cpu-air-cooler",
    "price": 2000,
    "cat": "cool",
    "inStock": false,
@@ -2829,24 +1429,8 @@
    "odd": false
   },
   {
-   "name": "AEROCOOL AERO 750W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/ar/products/aerocool-aero-750w-80-bronze-power-supply",
-   "price": 2499,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "AEROCOOL P500C Black Case Combo with 750W 80+ Bronze Power Supply",
    "url": "https://pctech-eg.com/products/aerocool-p500c-black-case-combo-with-750w-80-bronze-power-supply",
-   "price": 5499,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "AEROCOOL P500C Black Case Combo with 750W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/ar/products/aerocool-p500c-black-case-combo-with-750w-80-bronze-power-supply",
    "price": 5499,
    "cat": "psu",
    "inStock": false,
@@ -2861,24 +1445,8 @@
    "odd": false
   },
   {
-   "name": "APNX V2 White Computer Case",
-   "url": "https://pctech-eg.com/ar/products/apnx-v2-white-computer-case",
-   "price": 6999,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "APNX V2 Black Computer Case",
    "url": "https://pctech-eg.com/products/apnx-v2-black-computer-case",
-   "price": 6499,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "APNX V2 Black Computer Case",
-   "url": "https://pctech-eg.com/ar/products/apnx-v2-black-computer-case",
    "price": 6499,
    "cat": "case",
    "inStock": false,
@@ -2893,24 +1461,8 @@
    "odd": false
   },
   {
-   "name": "HIKSEMI Wave 256GB NVMe M.2 SS",
-   "url": "https://pctech-eg.com/ar/products/hiksemi-wave-256gb-nvme-m-2-ss",
-   "price": 2599,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "HIKSEMI E100 128GB 2.5 Inch SATA SSD",
    "url": "https://pctech-eg.com/products/hiksemi-e100-128gb-2-5-inch-sata-ssd",
-   "price": 1199,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "HIKSEMI E100 128GB 2.5 Inch SATA SSD",
-   "url": "https://pctech-eg.com/ar/products/hiksemi-e100-128gb-2-5-inch-sata-ssd",
    "price": 1199,
    "cat": "ssd",
    "inStock": false,
@@ -2925,24 +1477,8 @@
    "odd": false
   },
   {
-   "name": "HIKSEMI Wave 512GB NVMe M.2 SSD",
-   "url": "https://pctech-eg.com/ar/products/hiksemi-wave-512gb-nvme-m-2-ssd",
-   "price": 3499,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "HIKSEMI E100 256GB 2.5 Inch SATA SSD",
    "url": "https://pctech-eg.com/products/hiksemi-e100-256gb-2-5-inch-sata-ssd",
-   "price": 2199,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "HIKSEMI E100 256GB 2.5 Inch SATA SSD",
-   "url": "https://pctech-eg.com/ar/products/hiksemi-e100-256gb-2-5-inch-sata-ssd",
    "price": 2199,
    "cat": "ssd",
    "inStock": false,
@@ -2957,24 +1493,8 @@
    "odd": false
   },
   {
-   "name": "TORTOX Curvo ARGB Super Mid Tower PC Case",
-   "url": "https://pctech-eg.com/ar/products/tortox-curvo-argb-super-mid-tower-pc-case",
-   "price": 6499,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "COUGAR ATLAS 750W 80+ Bronze Power Supply",
    "url": "https://pctech-eg.com/products/cougar-atlas-750w-80-bronze-power-supply",
-   "price": 2949,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "COUGAR ATLAS 750W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/ar/products/cougar-atlas-750w-80-bronze-power-supply",
    "price": 2949,
    "cat": "psu",
    "inStock": false,
@@ -2989,24 +1509,8 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Thor T750M V3 750W 80+ Bronze Full Modular Power Supply",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-thor-t750m-v3-750w-80-bronze-full-modular-power-supply",
-   "price": 2899,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Netac Shadow 32GB (2x16GB) 3200MHz DDR4 RAM | High-Performance Gaming Memory",
    "url": "https://pctech-eg.com/products/netac-shadow-32gb-2x16gb-3200mhz-ddr4-ram-high-performance-gaming-memory",
-   "price": 11999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Netac Shadow 32GB (2x16GB) 3200MHz DDR4 RAM | High-Performance Gaming Memory",
-   "url": "https://pctech-eg.com/ar/products/netac-shadow-32gb-2x16gb-3200mhz-ddr4-ram-high-performance-gaming-memory",
    "price": 11999,
    "cat": "ram",
    "inStock": false,
@@ -3021,24 +1525,8 @@
    "odd": false
   },
   {
-   "name": "Netac Shadow II 32GB (2×16GB) DDR4 3200MHz Desktop RAM Kit",
-   "url": "https://pctech-eg.com/ar/products/netac-shadow-ii-32gb-2x16gb-ddr4-3200mhz-desktop-ram-kit",
-   "price": 11999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "TeamGroup T-Force Vulcan 8GB DDR4 3200MHz Desktop RAM",
    "url": "https://pctech-eg.com/products/teamgroup-t-force-vulcan-8gb-ddr4-3200mhz-desktop-ram",
-   "price": 2999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "TeamGroup T-Force Vulcan 8GB DDR4 3200MHz Desktop RAM",
-   "url": "https://pctech-eg.com/ar/products/teamgroup-t-force-vulcan-8gb-ddr4-3200mhz-desktop-ram",
    "price": 2999,
    "cat": "ram",
    "inStock": false,
@@ -3053,24 +1541,8 @@
    "odd": false
   },
   {
-   "name": "CRUCIAL 8GB 3200MHz DDR4 RAM – High-Speed Memory Module",
-   "url": "https://pctech-eg.com/ar/products/crucial-8gb-3200mhz-ddr4-ram-high-speed-memory-module",
-   "price": 2799,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "PATRIOT VIPER STEEL 8GB 3200MHz DDR4 RAM – High-Performance",
    "url": "https://pctech-eg.com/products/patriot-viper-steel-8gb-3200mhz-ddr4-ram-high-performance",
-   "price": 3249,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "PATRIOT VIPER STEEL 8GB 3200MHz DDR4 RAM – High-Performance",
-   "url": "https://pctech-eg.com/ar/products/patriot-viper-steel-8gb-3200mhz-ddr4-ram-high-performance",
    "price": 3249,
    "cat": "ram",
    "inStock": false,
@@ -3085,24 +1557,8 @@
    "odd": false
   },
   {
-   "name": "Corsair Vengeance RGB RS 16GB (2x8GB) 3200MHz DDR4 Gaming RAM Kit",
-   "url": "https://pctech-eg.com/ar/products/corsair-vengeance-rgb-rs-16gb-2x8gb-3200mhz-ddr4-gaming-ram-kit",
-   "price": 6999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Kingston FURY Beast 8GB DDR4 RGB",
    "url": "https://pctech-eg.com/products/kingston-fury-beast-8gb-ddr4-rgb",
-   "price": 3499,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Kingston FURY Beast 8GB DDR4 RGB",
-   "url": "https://pctech-eg.com/ar/products/kingston-fury-beast-8gb-ddr4-rgb",
    "price": 3499,
    "cat": "ram",
    "inStock": false,
@@ -3117,24 +1573,8 @@
    "odd": false
   },
   {
-   "name": "Technozone C500 With 5RGB FAN Case",
-   "url": "https://pctech-eg.com/ar/products/technozone-c500-with-5rgb-fan-case",
-   "price": 3499,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Team T-Force Delta RGB DDR4 16GB 3200MHz CL16 Black",
    "url": "https://pctech-eg.com/products/team-t-force-delta-rgb-ddr4-16gb-3200mhz-cl16-black",
-   "price": 6999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Team T-Force Delta RGB DDR4 16GB 3200MHz CL16 Black",
-   "url": "https://pctech-eg.com/ar/products/team-t-force-delta-rgb-ddr4-16gb-3200mhz-cl16-black",
    "price": 6999,
    "cat": "ram",
    "inStock": false,
@@ -3149,24 +1589,8 @@
    "odd": false
   },
   {
-   "name": "Kingston ValueRAM 16GB DDR4 3200MHz | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/kingston-valueram-16gb-ddr4-3200mhz-tray-version",
-   "price": 5899,
-   "cat": "cpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "XPG D50 RGB 16GB DDR4 3200MHz",
    "url": "https://pctech-eg.com/products/xpg-d50-rgb-16gb-ddr4-3200mhz",
-   "price": 6799,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "XPG D50 RGB 16GB DDR4 3200MHz",
-   "url": "https://pctech-eg.com/ar/products/xpg-d50-rgb-16gb-ddr4-3200mhz",
    "price": 6799,
    "cat": "ram",
    "inStock": false,
@@ -3181,24 +1605,8 @@
    "odd": false
   },
   {
-   "name": "Kingston FURY Beast RGB 8GB DDR4 3200MHz | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/kingston-fury-beast-rgb-8gb-ddr4-3200mhz-tray-version",
-   "price": 3799,
-   "cat": "cpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Crucial Value 8GB DDR4 3200MHz",
    "url": "https://pctech-eg.com/products/crucial-value-8gb-ddr4-3200mhz",
-   "price": 2999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Crucial Value 8GB DDR4 3200MHz",
-   "url": "https://pctech-eg.com/ar/products/crucial-value-8gb-ddr4-3200mhz",
    "price": 2999,
    "cat": "ram",
    "inStock": false,
@@ -3213,24 +1621,8 @@
    "odd": false
   },
   {
-   "name": "Crucial Value 16GB DDR5 5600MHz | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/crucial-value-16gb-ddr5-5600mhz-tray-version",
-   "price": 9999,
-   "cat": "cpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "SK hynix Value 8GB DDR5 5600MHz | Tray Version",
    "url": "https://pctech-eg.com/products/sk-hynix-value-8gb-ddr5-5600mhz-tray-version",
-   "price": 5499,
-   "cat": "cpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "SK hynix Value 8GB DDR5 5600MHz | Tray Version",
-   "url": "https://pctech-eg.com/ar/products/sk-hynix-value-8gb-ddr5-5600mhz-tray-version",
    "price": 5499,
    "cat": "cpu",
    "inStock": false,
@@ -3245,24 +1637,8 @@
    "odd": false
   },
   {
-   "name": "CORSAIR VENGEANCE RGB 32GB DDR5 5600MHz",
-   "url": "https://pctech-eg.com/ar/products/corsair-vengeance-rgb-32gb-ddr5-5600mhz",
-   "price": 20999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Lexar NS100 2TB 2.5″ SATA III SSD",
    "url": "https://pctech-eg.com/products/lexar-ns100-2tb-2-5-sata-iii-ssd",
-   "price": 10500,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Lexar NS100 2TB 2.5″ SATA III SSD",
-   "url": "https://pctech-eg.com/ar/products/lexar-ns100-2tb-2-5-sata-iii-ssd",
    "price": 10500,
    "cat": "ssd",
    "inStock": false,
@@ -3277,24 +1653,8 @@
    "odd": false
   },
   {
-   "name": "Segotep Bezer 360 ARGB Liquid Cooler Black",
-   "url": "https://pctech-eg.com/ar/products/segotep-bezer-360-argb-liquid-cooler-black",
-   "price": 3599,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Crucial Ballistix RGB 16GB (2x8GB) 3200MHz DDR4 Gaming Memory Kit – CL16 Desktop RAM",
    "url": "https://pctech-eg.com/products/crucial-ballistix-rgb-16gb-2x8gb-3200mhz-ddr4-gaming-memory-kit-cl16-desktop-ram",
-   "price": 5999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Crucial Ballistix RGB 16GB (2x8GB) 3200MHz DDR4 Gaming Memory Kit – CL16 Desktop RAM",
-   "url": "https://pctech-eg.com/ar/products/crucial-ballistix-rgb-16gb-2x8gb-3200mhz-ddr4-gaming-memory-kit-cl16-desktop-ram",
    "price": 5999,
    "cat": "ram",
    "inStock": false,
@@ -3309,24 +1669,8 @@
    "odd": false
   },
   {
-   "name": "XIGMATEK THOR T750M 750W 80+ BRONZE FULL MODULAR POWER Supply",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-thor-t750m-750w-80-bronze-full-modular-power-supply",
-   "price": 2800,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Vento VG11A Gaming Mid-Tower Case Without Psu",
    "url": "https://pctech-eg.com/products/vento-vg11a-gaming-mid-tower-case-without-psu",
-   "price": 1950,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Vento VG11A Gaming Mid-Tower Case Without Psu",
-   "url": "https://pctech-eg.com/ar/products/vento-vg11a-gaming-mid-tower-case-without-psu",
    "price": 1950,
    "cat": "psu",
    "inStock": false,
@@ -3341,24 +1685,8 @@
    "odd": false
   },
   {
-   "name": "GAMDIAS AURA GL240 CPU Liquid Cooler",
-   "url": "https://pctech-eg.com/ar/products/gamdias-aura-gl240-cpu-liquid-cooler",
-   "price": 2999,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Dahua C800A 120GB 2.5 SATA III 6Gb s 3D TLC SSD DHI-SSD-C800AS120G",
    "url": "https://pctech-eg.com/products/dahua-c800a-120gb-2-5-sata-iii-6gb-s-3d-tlc-ssd-dhi-ssd-c800as120g",
-   "price": 750,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Dahua C800A 120GB 2.5 SATA III 6Gb s 3D TLC SSD DHI-SSD-C800AS120G",
-   "url": "https://pctech-eg.com/ar/products/dahua-c800a-120gb-2-5-sata-iii-6gb-s-3d-tlc-ssd-dhi-ssd-c800as120g",
    "price": 750,
    "cat": "ssd",
    "inStock": false,
@@ -3373,24 +1701,8 @@
    "odd": false
   },
   {
-   "name": "Case Technozone C400 With 4 fans 120mm ARGB",
-   "url": "https://pctech-eg.com/ar/products/case-technozone-c400-with-4-fans-120mm-argb",
-   "price": 2899,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Cooler Master Hyper 212 Spectrum V3 CPU Air Cooler",
    "url": "https://pctech-eg.com/products/cooler-master-hyper-212-spectrum-v3-cpu-air-cooler",
-   "price": 1899,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Cooler Master Hyper 212 Spectrum V3 CPU Air Cooler",
-   "url": "https://pctech-eg.com/ar/products/cooler-master-hyper-212-spectrum-v3-cpu-air-cooler",
    "price": 1899,
    "cat": "cool",
    "inStock": false,
@@ -3405,24 +1717,8 @@
    "odd": false
   },
   {
-   "name": "Wd Blue 2Tb Internal Desktop Hard Drive",
-   "url": "https://pctech-eg.com/ar/products/wd-blue-2tb-internal-desktop-hard-drive",
-   "price": 2899,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Asus Rog Thor 1200W Platinum II ATX Power Supply",
    "url": "https://pctech-eg.com/products/asus-rog-thor-1200w-platinum-ii-atx-power-supply",
-   "price": 16450,
-   "cat": "psu",
-   "inStock": false,
-   "odd": true
-  },
-  {
-   "name": "Asus Rog Thor 1200W Platinum II ATX Power Supply",
-   "url": "https://pctech-eg.com/ar/products/asus-rog-thor-1200w-platinum-ii-atx-power-supply",
    "price": 16450,
    "cat": "psu",
    "inStock": false,
@@ -3437,24 +1733,8 @@
    "odd": false
   },
   {
-   "name": "Lexar Ns100 256Gb Internal Solid State Drive SSD",
-   "url": "https://pctech-eg.com/ar/products/lexar-ns100-256gb-internal-solid-state-drive-ssd",
-   "price": 999,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Xander WaterWheel 360 ARGB Liquid Cooling",
    "url": "https://pctech-eg.com/products/xander-waterwheel-360-argb-liquid-cooling",
-   "price": 3999,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xander WaterWheel 360 ARGB Liquid Cooling",
-   "url": "https://pctech-eg.com/ar/products/xander-waterwheel-360-argb-liquid-cooling",
    "price": 3999,
    "cat": "cool",
    "inStock": false,
@@ -3469,24 +1749,8 @@
    "odd": false
   },
   {
-   "name": "Xander Velox ARGB Mid Tower Case + Power Supply 80 Plus White 600W",
-   "url": "https://pctech-eg.com/ar/products/xander-velox-argb-mid-tower-case-power-supply-80-plus-white-600w",
-   "price": 3299,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Redragon G651 Gaming Case WITH POWER 600W",
    "url": "https://pctech-eg.com/products/redragon-g651-gaming-case-with-power-600w",
-   "price": 2999,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Redragon G651 Gaming Case WITH POWER 600W",
-   "url": "https://pctech-eg.com/ar/products/redragon-g651-gaming-case-with-power-600w",
    "price": 2999,
    "cat": "case",
    "inStock": false,
@@ -3501,24 +1765,8 @@
    "odd": false
   },
   {
-   "name": "Vento VG11A Gaming Mid-Tower Case + FSP 650W 80+ Bronze PSU",
-   "url": "https://pctech-eg.com/ar/products/vento-vg11a-gaming-mid-tower-case-fsp-650w-80-bronze-psu",
-   "price": 4299,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Cooler Master MasterLiquid ML240L ARGB V2",
    "url": "https://pctech-eg.com/products/cooler-master-masterliquid-ml240l-argb-v2",
-   "price": 3750,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Cooler Master MasterLiquid ML240L ARGB V2",
-   "url": "https://pctech-eg.com/ar/products/cooler-master-masterliquid-ml240l-argb-v2",
    "price": 3750,
    "cat": "cool",
    "inStock": false,
@@ -3533,24 +1781,8 @@
    "odd": false
   },
   {
-   "name": "Lexar Ns100 128Gb Solid State Drive SSD",
-   "url": "https://pctech-eg.com/ar/products/lexar-ns100-128gb-solid-state-drive-ssd",
-   "price": 575,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Xander Velox ARGB Mid Tower Case",
    "url": "https://pctech-eg.com/products/xander-velox-argb-mid-tower-case",
-   "price": 2699,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xander Velox ARGB Mid Tower Case",
-   "url": "https://pctech-eg.com/ar/products/xander-velox-argb-mid-tower-case",
    "price": 2699,
    "cat": "case",
    "inStock": false,
@@ -3565,24 +1797,8 @@
    "odd": false
   },
   {
-   "name": "Xander Velox ARGB Mid Tower Case + Power Supply 80 Plus White 650W",
-   "url": "https://pctech-eg.com/ar/products/xander-velox-argb-mid-tower-case-power-supply-80-plus-white-650w",
-   "price": 3799,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Crucial BX500 500GB 2.5-inch SATA 3D NAND Internal SSD",
    "url": "https://pctech-eg.com/products/crucial-bx500-500gb-2-5-inch-sata-3d-nand-internal-ssd",
-   "price": 1899,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Crucial BX500 500GB 2.5-inch SATA 3D NAND Internal SSD",
-   "url": "https://pctech-eg.com/ar/products/crucial-bx500-500gb-2-5-inch-sata-3d-nand-internal-ssd",
    "price": 1899,
    "cat": "ssd",
    "inStock": false,
@@ -3597,24 +1813,8 @@
    "odd": false
   },
   {
-   "name": "Cooler Master CMP-500 Mid Tower Desktop Case + 600W PSU",
-   "url": "https://pctech-eg.com/ar/products/cooler-master-cmp-500-mid-tower-desktop-case-600w-psu",
-   "price": 2000,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "ASUS TUF GAMING 1200W 80+Gold Full Modular True Rated Power Supply",
    "url": "https://pctech-eg.com/products/asus-tuf-gaming-1200w-80gold-full-modular-true-rated-power-supply",
-   "price": 12299,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "ASUS TUF GAMING 1200W 80+Gold Full Modular True Rated Power Supply",
-   "url": "https://pctech-eg.com/ar/products/asus-tuf-gaming-1200w-80gold-full-modular-true-rated-power-supply",
    "price": 12299,
    "cat": "psu",
    "inStock": false,
@@ -3629,24 +1829,8 @@
    "odd": false
   },
   {
-   "name": "TechnoZone C270 Gaming Case WITH 5 RGB FAN",
-   "url": "https://pctech-eg.com/ar/products/technozone-c270-gaming-case-with-5-rgb-fan",
-   "price": 2850,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Samsung 980 250GB NVMe M.2",
    "url": "https://pctech-eg.com/products/samsung-980-250gb-nvme-m-2",
-   "price": 2150,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Samsung 980 250GB NVMe M.2",
-   "url": "https://pctech-eg.com/ar/products/samsung-980-250gb-nvme-m-2",
    "price": 2150,
    "cat": "ssd",
    "inStock": false,
@@ -3661,24 +1845,8 @@
    "odd": false
   },
   {
-   "name": "Cooler Master MasterGel Regular High Performance Th Thermal GREASE",
-   "url": "https://pctech-eg.com/ar/products/cooler-master-mastergel-regular-high-performance-th-thermal-grease",
-   "price": 350,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Kingston Nv1 250Gb M.2 Nvme Internal Solid State Drive SSD",
    "url": "https://pctech-eg.com/products/kingston-nv1-250gb-m-2-nvme-internal-solid-state-drive-ssd",
-   "price": 1750,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Kingston Nv1 250Gb M.2 Nvme Internal Solid State Drive SSD",
-   "url": "https://pctech-eg.com/ar/products/kingston-nv1-250gb-m-2-nvme-internal-solid-state-drive-ssd",
    "price": 1750,
    "cat": "ssd",
    "inStock": false,
@@ -3693,24 +1861,8 @@
    "odd": false
   },
   {
-   "name": "SEGOTEP Frozen Tower Ts4-M CPU fan",
-   "url": "https://pctech-eg.com/ar/products/segotep-frozen-tower-ts4-m-cpu-fan",
-   "price": 750,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Hikvision Desire 512Gb M.2 Nvme Internal Solid State Drive SSD",
    "url": "https://pctech-eg.com/products/hikvision-desire-512gb-m-2-nvme-internal-solid-state-drive-ssd",
-   "price": 2850,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Hikvision Desire 512Gb M.2 Nvme Internal Solid State Drive SSD",
-   "url": "https://pctech-eg.com/ar/products/hikvision-desire-512gb-m-2-nvme-internal-solid-state-drive-ssd",
    "price": 2850,
    "cat": "ssd",
    "inStock": false,
@@ -3725,24 +1877,8 @@
    "odd": false
   },
   {
-   "name": "Samsung 980 PCIe 3.0 NVMe SSD 1TB",
-   "url": "https://pctech-eg.com/ar/products/samsung-980-pcie-3-0-nvme-ssd-1tb",
-   "price": 4850,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Segotep KL- Aeolus Super Mid Tower Gaming Case",
    "url": "https://pctech-eg.com/products/segotep-kl-aeolus-super-mid-tower-gaming-case",
-   "price": 4500,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Segotep KL- Aeolus Super Mid Tower Gaming Case",
-   "url": "https://pctech-eg.com/ar/products/segotep-kl-aeolus-super-mid-tower-gaming-case",
    "price": 4500,
    "cat": "case",
    "inStock": false,
@@ -3757,24 +1893,8 @@
    "odd": false
   },
   {
-   "name": "Team Group T-Force CARDEA Z44L 500GB NVMe PCIe Gen4 x4 Solid State Drive",
-   "url": "https://pctech-eg.com/ar/products/team-group-t-force-cardea-z44l-500gb-nvme-pcie-gen4-x4-solid-state-drive",
-   "price": 2999,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Hikvision E100 512GB SATA III SSD | Fast & Reliable 2.5” Storage Upgrade",
    "url": "https://pctech-eg.com/products/hikvision-e100-512gb-sata-iii-ssd-fast-reliable-2-5-storage-upgrade",
-   "price": 2500,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Hikvision E100 512GB SATA III SSD | Fast & Reliable 2.5” Storage Upgrade",
-   "url": "https://pctech-eg.com/ar/products/hikvision-e100-512gb-sata-iii-ssd-fast-reliable-2-5-storage-upgrade",
    "price": 2500,
    "cat": "ssd",
    "inStock": false,
@@ -3789,24 +1909,8 @@
    "odd": false
   },
   {
-   "name": "DAHUA C800A 128GB SATA III 2.5″ SSD",
-   "url": "https://pctech-eg.com/ar/products/dahua-c800a-128gb-sata-iii-2-5-ssd",
-   "price": 1499,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Hikvision DDR4 Gaming U10 8GB 3200MHz CL16 Desktop RAM",
    "url": "https://pctech-eg.com/products/hikvision-ddr4-gaming-u10-8gb-3200mhz-cl16-desktop-ram",
-   "price": 2750,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Hikvision DDR4 Gaming U10 8GB 3200MHz CL16 Desktop RAM",
-   "url": "https://pctech-eg.com/ar/products/hikvision-ddr4-gaming-u10-8gb-3200mhz-cl16-desktop-ram",
    "price": 2750,
    "cat": "ram",
    "inStock": false,
@@ -3821,24 +1925,8 @@
    "odd": false
   },
   {
-   "name": "Dahua C800A 240GB SSD Internal Solid State Drive",
-   "url": "https://pctech-eg.com/ar/products/dahua-c800a-240gb-ssd-internal-solid-state-drive",
-   "price": 850,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "XIGMATEK THOR T850M 850W 80+ BRONZE FULL MODULAR POWER Supply",
    "url": "https://pctech-eg.com/products/xigmatek-thor-t850m-850w-80-bronze-full-modular-power-supply",
-   "price": 3350,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "XIGMATEK THOR T850M 850W 80+ BRONZE FULL MODULAR POWER Supply",
-   "url": "https://pctech-eg.com/ar/products/xigmatek-thor-t850m-850w-80-bronze-full-modular-power-supply",
    "price": 3350,
    "cat": "psu",
    "inStock": false,
@@ -3853,24 +1941,8 @@
    "odd": false
   },
   {
-   "name": "Segotep KL-360 AIO Liquid CPU Cooler Water Cooling",
-   "url": "https://pctech-eg.com/ar/products/segotep-kl-360-aio-liquid-cpu-cooler-water-cooling",
-   "price": 4999,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "SEGOTEP BEZER 240mm ARGB Liquid Cooler",
    "url": "https://pctech-eg.com/products/segotep-bezer-240mm-argb-liquid-cooler",
-   "price": 2599,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "SEGOTEP BEZER 240mm ARGB Liquid Cooler",
-   "url": "https://pctech-eg.com/ar/products/segotep-bezer-240mm-argb-liquid-cooler",
    "price": 2599,
    "cat": "cool",
    "inStock": false,
@@ -3885,24 +1957,8 @@
    "odd": false
   },
   {
-   "name": "TEAMGROUP MP33 M.2 PCIe 256GB SSD NVMe",
-   "url": "https://pctech-eg.com/ar/products/teamgroup-mp33-m-2-pcie-256gb-ssd-nvme",
-   "price": 1049,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Samsung 980 Pro 500Gb M.2 Nvme Internal Solid State Drive SSD",
    "url": "https://pctech-eg.com/products/samsung-980-pro-500gb-m-2-nvme-internal-solid-state-drive-ssd",
-   "price": 4300,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Samsung 980 Pro 500Gb M.2 Nvme Internal Solid State Drive SSD",
-   "url": "https://pctech-eg.com/ar/products/samsung-980-pro-500gb-m-2-nvme-internal-solid-state-drive-ssd",
    "price": 4300,
    "cat": "ssd",
    "inStock": false,
@@ -3917,24 +1973,8 @@
    "odd": false
   },
   {
-   "name": "Seagate Video 3.5 HDD Internal Hard Drive Bare Drive – 1000GB",
-   "url": "https://pctech-eg.com/ar/products/seagate-video-3-5-hdd-internal-hard-drive-bare-drive-1000gb",
-   "price": 1450,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "TwinMOS Alpha Pro NVMe 2TB SSD | High-Speed PCIe M.2",
    "url": "https://pctech-eg.com/products/twinmos-alpha-pro-nvme-2tb-ssd-high-speed-pcie-m-2",
-   "price": 7249,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "TwinMOS Alpha Pro NVMe 2TB SSD | High-Speed PCIe M.2",
-   "url": "https://pctech-eg.com/ar/products/twinmos-alpha-pro-nvme-2tb-ssd-high-speed-pcie-m-2",
    "price": 7249,
    "cat": "ssd",
    "inStock": false,
@@ -3949,24 +1989,8 @@
    "odd": false
   },
   {
-   "name": "Dahua C800A 500GB SSD Internal Solid State Drive",
-   "url": "https://pctech-eg.com/ar/products/dahua-c800a-500gb-ssd-internal-solid-state-drive",
-   "price": 1500,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "GAMDIAS NESO P1 Dual-Chamber FULL Tower Case",
    "url": "https://pctech-eg.com/products/gamdias-neso-p1-dual-chamber-full-tower-case",
-   "price": 6499,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "GAMDIAS NESO P1 Dual-Chamber FULL Tower Case",
-   "url": "https://pctech-eg.com/ar/products/gamdias-neso-p1-dual-chamber-full-tower-case",
    "price": 6499,
    "cat": "case",
    "inStock": false,
@@ -3981,24 +2005,8 @@
    "odd": false
   },
   {
-   "name": "ASUS TUF GAMING 850G 80+Gold Power Supply",
-   "url": "https://pctech-eg.com/ar/products/asus-tuf-gaming-850g-80gold-power-supply",
-   "price": 7799,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "ASUS TUF GAMING 1000W (ATX 3.0) 80 Plus Gold Fully Modular Power Supply",
    "url": "https://pctech-eg.com/products/asus-tuf-gaming-1000w-atx-3-0-80-plus-gold-fully-modular-power-supply",
-   "price": 9400,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "ASUS TUF GAMING 1000W (ATX 3.0) 80 Plus Gold Fully Modular Power Supply",
-   "url": "https://pctech-eg.com/ar/products/asus-tuf-gaming-1000w-atx-3-0-80-plus-gold-fully-modular-power-supply",
    "price": 9400,
    "cat": "psu",
    "inStock": false,
@@ -4013,24 +2021,8 @@
    "odd": false
   },
   {
-   "name": "PNY XLR8 Gaming RGB 16GB (2x8GB) 3600MHz DDR4 RAM Kit",
-   "url": "https://pctech-eg.com/ar/products/pny-xlr8-gaming-rgb-16gb-2x8gb-3600mhz-ddr4-ram-kit",
-   "price": 6999,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Dahua C970 NVMe 1TB SSD | High-Speed PCIe Gen4 Storage",
    "url": "https://pctech-eg.com/products/dahua-c970-nvme-1tb-ssd-high-speed-pcie-gen4-storage",
-   "price": 6699,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Dahua C970 NVMe 1TB SSD | High-Speed PCIe Gen4 Storage",
-   "url": "https://pctech-eg.com/ar/products/dahua-c970-nvme-1tb-ssd-high-speed-pcie-gen4-storage",
    "price": 6699,
    "cat": "ssd",
    "inStock": false,
@@ -4045,24 +2037,8 @@
    "odd": false
   },
   {
-   "name": "XPG DDR4 D60G RGB 16GB (2x8GB) 3200MHz Desktop Memory Kit – CL16 Gaming RAM",
-   "url": "https://pctech-eg.com/ar/products/xpg-ddr4-d60g-rgb-16gb-2x8gb-3200mhz-desktop-memory-kit-cl16-gaming-ram",
-   "price": 6799,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Lexar NM620 256GB M.2 2280 PCIe NVMe SSD",
    "url": "https://pctech-eg.com/products/lexar-nm620-256gb-m-2-2280-pcie-nvme-ssd",
-   "price": 2100,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Lexar NM620 256GB M.2 2280 PCIe NVMe SSD",
-   "url": "https://pctech-eg.com/ar/products/lexar-nm620-256gb-m-2-2280-pcie-nvme-ssd",
    "price": 2100,
    "cat": "ssd",
    "inStock": false,
@@ -4077,24 +2053,8 @@
    "odd": false
   },
   {
-   "name": "Samsung 870 Evo 500Gb Internal Solid State Drive SSD",
-   "url": "https://pctech-eg.com/ar/products/samsung-870-evo-500gb-internal-solid-state-drive-ssd",
-   "price": 2850,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "XPG Spectrix D50 8GB DDR4 3200MHz Desktop RAM",
    "url": "https://pctech-eg.com/products/xpg-spectrix-d50-8gb-ddr4-3200mhz-desktop-ram",
-   "price": 3499,
-   "cat": "ram",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "XPG Spectrix D50 8GB DDR4 3200MHz Desktop RAM",
-   "url": "https://pctech-eg.com/ar/products/xpg-spectrix-d50-8gb-ddr4-3200mhz-desktop-ram",
    "price": 3499,
    "cat": "ram",
    "inStock": false,
@@ -4109,8 +2069,24 @@
    "odd": false
   },
   {
+   "name": "Samsung 870 Evo 500Gb Internal Solid State Drive SSD",
+   "url": "https://pctech-eg.com/products/samsung-870-evo-500gb-internal-solid-state-drive-ssd",
+   "price": 2850,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "XPG Spectrix D50 8GB DDR4 3200MHz Desktop RAM",
+   "url": "https://pctech-eg.com/products/xpg-spectrix-d50-8gb-ddr4-3200mhz-desktop-ram",
+   "price": 3499,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
    "name": "Xander Velox ARGB Mid Tower Case + Power Supply 80 Plus White 700W",
-   "url": "https://pctech-eg.com/ar/products/xander-velox-argb-mid-tower-case-power-supply-80-plus-white-700w",
+   "url": "https://pctech-eg.com/products/xander-velox-argb-mid-tower-case-power-supply-80-plus-white-700w",
    "price": 4599,
    "cat": "psu",
    "inStock": false,
@@ -4125,24 +2101,8 @@
    "odd": false
   },
   {
-   "name": "WD BLUE SN5000 512GB SSD NVME",
-   "url": "https://pctech-eg.com/ar/products/wd-blue-sn5000-512gb-ssd-nvme",
-   "price": 3500,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "Hikvision C100 240Gb Internal Solid State Drive SSD",
    "url": "https://pctech-eg.com/products/hikvision-c100-240gb-internal-solid-state-drive-ssd",
-   "price": 900,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Hikvision C100 240Gb Internal Solid State Drive SSD",
-   "url": "https://pctech-eg.com/ar/products/hikvision-c100-240gb-internal-solid-state-drive-ssd",
    "price": 900,
    "cat": "ssd",
    "inStock": false,
@@ -4157,24 +2117,8 @@
    "odd": false
   },
   {
-   "name": "DEEPCOOL PF500 500 Watts PSU 80 Plus",
-   "url": "https://pctech-eg.com/ar/products/deepcool-pf500-500-watts-psu-80-plus",
-   "price": 1499,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "COOLER MASTER CMP 520 3FANS ARGB Power 600W Elite V3",
    "url": "https://pctech-eg.com/products/cooler-master-cmp-520-3fans-argb-power-600w-elite-v3",
-   "price": 4500,
-   "cat": "cool",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "COOLER MASTER CMP 520 3FANS ARGB Power 600W Elite V3",
-   "url": "https://pctech-eg.com/ar/products/cooler-master-cmp-520-3fans-argb-power-600w-elite-v3",
    "price": 4500,
    "cat": "cool",
    "inStock": false,
@@ -4189,24 +2133,8 @@
    "odd": false
   },
   {
-   "name": "Patriot P220 SSD 512GB SATA 3 Internal Solid State Drive 2.5",
-   "url": "https://pctech-eg.com/ar/products/patriot-p220-ssd-512gb-sata-3-internal-solid-state-drive-2-5",
-   "price": 3000,
-   "cat": "ssd",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "DarkFlash PMT 850 Gold Full Modular Power Supply",
    "url": "https://pctech-eg.com/products/darkflash-pmt-850-gold-full-modular-power-supply",
-   "price": 4999,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "DarkFlash PMT 850 Gold Full Modular Power Supply",
-   "url": "https://pctech-eg.com/ar/products/darkflash-pmt-850-gold-full-modular-power-supply",
    "price": 4999,
    "cat": "psu",
    "inStock": false,
@@ -4221,14 +2149,6 @@
    "odd": false
   },
   {
-   "name": "DEEPCOOL PF650 650 Watts PSU 80 Plus",
-   "url": "https://pctech-eg.com/ar/products/deepcool-pf650-650-watts-psu-80-plus",
-   "price": 1899,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "DarkFlash PMT 750 Gold Full Modular Power Supply",
    "url": "https://pctech-eg.com/products/darkflash-pmt-750-gold-full-modular-power-supply",
    "price": 4399,
@@ -4237,12 +2157,620 @@
    "odd": false
   },
   {
-   "name": "DarkFlash PMT 750 Gold Full Modular Power Supply",
-   "url": "https://pctech-eg.com/ar/products/darkflash-pmt-750-gold-full-modular-power-supply",
+   "name": "Samsung 8GB 3200MHz DDR4 Desktop RAM | TRAY VERSION",
+   "url": "https://pctech-eg.com/products/samsung-8gb-3200mhz-ddr4-desktop-ram-tray-version",
+   "price": 2750,
+   "cat": "cpu",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Team T-Force Delta RGB White Edition 32GB (2x16GB) 3200MHz DDR4 Gaming RAM",
+   "url": "https://pctech-eg.com/products/team-t-force-delta-rgb-white-edition-32gb-2x16gb-3200mhz-ddr4-gaming-ram",
+   "price": 11999,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "PNY 8GB 3200MHz DDR4 Desktop RAM",
+   "url": "https://pctech-eg.com/products/pny-8gb-3200mhz-ddr4-desktop-ram",
+   "price": 2750,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "HIKVISION Desire 128GB M.2 NVMe PCIe SSD",
+   "url": "https://pctech-eg.com/products/hikvision-desire-128gb-m-2-nvme-pcie-ssd",
+   "price": 1200,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Kingston ValueRAM 8GB DDR4 2666MHz Desktop Memory",
+   "url": "https://pctech-eg.com/products/kingston-valueram-8gb-ddr4-2666mhz-desktop-memory",
+   "price": 2499,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "HP V8 RGB 16GB (2×8GB) DDR4 3200MHz Desktop RAM Kit",
+   "url": "https://pctech-eg.com/products/hp-v8-rgb-16gb-2x8gb-ddr4-3200mhz-desktop-ram-kit",
+   "price": 6499,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "TwinMOS Alpha Pro NVMe 512GB SSD | High-Speed M.2",
+   "url": "https://pctech-eg.com/products/twinmos-alpha-pro-nvme-512gb-ssd-high-speed-m-2",
+   "price": 3999,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Kingston NV1 NVMe 2TB SSD | High-Speed PCIe Storage",
+   "url": "https://pctech-eg.com/products/kingston-nv1-nvme-2tb-ssd-high-speed-pcie-storage",
+   "price": 10499,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Thermalright Assassin King 120 SE ARGB CPU Air Cooler",
+   "url": "https://pctech-eg.com/products/thermalright-assassin-king-120-se-argb-cpu-air-cooler",
+   "price": 1199,
+   "cat": "cool",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Lexar ARES RGB 32GB (2x16GB) DDR5 6400MHz Gaming RAM – Memory Kit",
+   "url": "https://pctech-eg.com/products/lexar-ares-rgb-32gb-2x16gb-ddr5-6400mhz-gaming-ram-memory-kit",
+   "price": 19999,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Corsair Vengeance RGB RS 8GB 3200MHz DDR4 Gaming RAM",
+   "url": "https://pctech-eg.com/products/corsair-vengeance-rgb-rs-8gb-3200mhz-ddr4-gaming-ram",
+   "price": 3499,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "G.SKILL Trident Z RGB 16GB (2x8GB) 3200MHz DDR4 Gaming RAM Kit",
+   "url": "https://pctech-eg.com/products/g-skill-trident-z-rgb-16gb-2x8gb-3200mhz-ddr4-gaming-ram-kit",
+   "price": 7499,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "TWINMOS CONCORD RGB 16GB DDR4 3200MHz Gaming RAM",
+   "url": "https://pctech-eg.com/products/twinmos-concord-rgb-16gb-ddr4-3200mhz-gaming-ram",
+   "price": 6788,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "HIKVISION Desire 256GB SATA III 2.5″ SSD",
+   "url": "https://pctech-eg.com/products/hikvision-desire-256gb-sata-iii-2-5-ssd",
+   "price": 1750,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "TwinMOS H2 Ultra 128GB SATA III SSD | Fast 2.5” Storage",
+   "url": "https://pctech-eg.com/products/twinmos-h2-ultra-128gb-sata-iii-ssd-fast-2-5-storage",
+   "price": 950,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Patriot Viper Gaming DDR5 32GB (2×16GB) 6400MHz Desktop RAM Kit",
+   "url": "https://pctech-eg.com/products/patriot-viper-gaming-ddr5-32gb-2x16gb-6400mhz-desktop-ram-kit",
+   "price": 21500,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "TwinMOS H2 Ultra Hyper 512GB SATA III SSD | Fast 2.5” Storage",
+   "url": "https://pctech-eg.com/products/twinmos-h2-ultra-hyper-512gb-sata-iii-ssd-fast-2-5-storage",
+   "price": 3799,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "DAHUA C800A 512GB SATA III 2.5″ SSD",
+   "url": "https://pctech-eg.com/products/dahua-c800a-512gb-sata-iii-2-5-ssd",
+   "price": 2500,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "TEAMGROUP 16GB DDR4 3200MHz",
+   "url": "https://pctech-eg.com/products/teamgroup-16gb-ddr4-3200mhz",
+   "price": 5500,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "TwinMOS 32GB 3200MHz DDR4 Desktop RAM",
+   "url": "https://pctech-eg.com/products/twinmos-32gb-3200mhz-ddr4-desktop-ram",
+   "price": 10750,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Corsair Vengeance RGB PRO 16GB (2x8GB) 3000MHz DDR4 Gaming RAM Kit",
+   "url": "https://pctech-eg.com/products/corsair-vengeance-rgb-pro-16gb-2x8gb-3000mhz-ddr4-gaming-ram-kit",
+   "price": 6499,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Kingston FURY Beast 8GB 3200MHz DDR4 Desktop RAM  | TRAY VERSION",
+   "url": "https://pctech-eg.com/products/kingston-fury-beast-8gb-3200mhz-ddr4-desktop-ram-tray-version",
+   "price": 3000,
+   "cat": "cpu",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Corsair Vengeance 64GB (4x16GB) DDR5 5600MHz Memory Kit",
+   "url": "https://pctech-eg.com/products/corsair-vengeance-64gb-4x16gb-ddr5-5600mhz-memory-kit",
+   "price": 39999,
+   "cat": "ram",
+   "inStock": false,
+   "odd": true
+  },
+  {
+   "name": "Corsair Vengeance RGB PRO 16GB (2x8GB) 3600MHz | RAM Kit",
+   "url": "https://pctech-eg.com/products/corsair-vengeance-rgb-pro-16gb-2x8gb-3600mhz-ram-kit",
+   "price": 7499,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "DMOG RGB 16GB 3200MHz DDR4 Gaming RAM",
+   "url": "https://pctech-eg.com/products/dmog-rgb-16gb-3200mhz-ddr4-gaming-ram",
+   "price": 6799,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Corsair Vengeance RGB PRO 8GB 3200MHz DDR4 Gaming RAM",
+   "url": "https://pctech-eg.com/products/corsair-vengeance-rgb-pro-8gb-3200mhz-ddr4-gaming-ram",
+   "price": 3799,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "PNY XLR8 Gaming RGB 16GB (2x8GB) 3200MHz DDR4 RAM Kit",
+   "url": "https://pctech-eg.com/products/pny-xlr8-gaming-rgb-16gb-2x8gb-3200mhz-ddr4-ram-kit",
+   "price": 6499,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Thermalright Assassin X120 Refined SE CPU Air Cooler",
+   "url": "https://pctech-eg.com/products/thermalright-assassin-x120-refined-se-cpu-air-cooler",
+   "price": 1199,
+   "cat": "cool",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "HP V6 8GB 3200MHz DDR4 Desktop RAM",
+   "url": "https://pctech-eg.com/products/hp-v6-8gb-3200mhz-ddr4-desktop-ram",
+   "price": 3299,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Peerless Assassin 120 Digital ARGB BLACK CPU Air Cooler",
+   "url": "https://pctech-eg.com/products/peerless-assassin-120-digital-argb-black-cpu-air-cooler",
+   "price": 2899,
+   "cat": "cool",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Samsung Odyssey G5 32″ 2K 144Hz Gaming Monitor – Tray",
+   "url": "https://pctech-eg.com/products/samsung-odyssey-g5-32-2k-144hz-gaming-monitor-tray",
+   "price": 6500,
+   "cat": "cpu",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Patriot P300 512GB M.2 NVMe PCIe Gen3 x4 Internal SSD",
+   "url": "https://pctech-eg.com/products/patriot-p300-512gb-m-2-nvme-pcie-gen3-x4-internal-ssd",
    "price": 4399,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Kingston FURY Beast 32GB (2×16GB) DDR4 3200MHz CL16 Desktop RAM Kit",
+   "url": "https://pctech-eg.com/products/kingston-fury-beast-32gb-2x16gb-ddr4-3200mhz-cl16-desktop-ram-kit",
+   "price": 11500,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Samsung Odyssey G5 27″ 2K 144Hz Gaming Monitor – Tray",
+   "url": "https://pctech-eg.com/products/samsung-odyssey-g5-27-2k-144hz-gaming-monitor-tray",
+   "price": 6000,
+   "cat": "cpu",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "CUSU C300 480GB SATA III 2.5-Inch Internal SSD",
+   "url": "https://pctech-eg.com/products/cusu-c300-480gb-sata-iii-2-5-inch-internal-ssd",
+   "price": 3799,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "HyperX FURY RGB 16GB (2x8GB) DDR4 3200MHz Dual Channel",
+   "url": "https://pctech-eg.com/products/hyperx-fury-rgb-16gb-2x8gb-ddr4-3200mhz-dual-channel",
+   "price": 6499,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Lian Li RB0750B 750W 80+ Bronze Power Supply – Tray Version",
+   "url": "https://pctech-eg.com/products/lian-li-rb0750b-750w-80-bronze-power-supply-tray-version",
+   "price": 3000,
+   "cat": "cpu",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "LEXAR ARES RGB 32GB (2x16GB) DDR4 3600MHz Gaming RAM – RGB",
+   "url": "https://pctech-eg.com/products/lexar-ares-rgb-32gb-2x16gb-ddr4-3600mhz-gaming-ram-rgb",
+   "price": 12499,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "CUSU NVMe CV3500Q 512GB M.2 PCIe 3.0 SSD – High-Speed Storage",
+   "url": "https://pctech-eg.com/products/cusu-nvme-cv3500q-512gb-m-2-pcie-3-0-ssd-high-speed-storage",
+   "price": 4299,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "MERCUREY 500GB NVMe M.2 SSD – High-Speed PCIe Solid State Drive",
+   "url": "https://pctech-eg.com/products/mercurey-500gb-nvme-m-2-ssd-high-speed-pcie-solid-state-drive",
+   "price": 3999,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Kingston A400 480GB SATA III 2.5 Inch SSD – High-Speed",
+   "url": "https://pctech-eg.com/products/kingston-a400-480gb-sata-iii-2-5-inch-ssd-high-speed",
+   "price": 2999,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "PNY CS2140 500GB NVMe M.2 PCIe Gen4 SSD – High-Speed Solid State Drive",
+   "url": "https://pctech-eg.com/products/pny-cs2140-500gb-nvme-m-2-pcie-gen4-ssd-high-speed-solid-state-drive",
+   "price": 4199,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Kingston A400 240GB SATA III 2.5 Inch SSD",
+   "url": "https://pctech-eg.com/products/kingston-a400-240gb-sata-iii-2-5-inch-ssd",
+   "price": 1999,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "HIKVISION E100 128GB SATA III SSD 2.5 Inch – High Speed Solid State Drive",
+   "url": "https://pctech-eg.com/products/hikvision-e100-128gb-sata-iii-ssd-2-5-inch-high-speed-solid-state-drive",
+   "price": 1299,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Crucial P3 Plus 1TB NVMe PCIe Gen4 M.2 SSD",
+   "url": "https://pctech-eg.com/products/crucial-p3-plus-1tb-nvme-pcie-gen4-m-2-ssd",
+   "price": 6749,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Crucial P3 500GB NVMe PCIe 3.0 M.2 SSD – High-Speed Solid State Drive",
+   "url": "https://pctech-eg.com/products/crucial-p3-500gb-nvme-pcie-3-0-m-2-ssd-high-speed-solid-state-drive",
+   "price": 4199,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Samsung 980 PRO 256GB NVMe PCIe Gen4 M.2 SSD – Ultra-Fast",
+   "url": "https://pctech-eg.com/products/samsung-980-pro-256gb-nvme-pcie-gen4-m-2-ssd-ultra-fast",
+   "price": 4499,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "LEVEN 240GB SATA III 2.5 Inch SSD – Fast & Reliable Solid State Drive",
+   "url": "https://pctech-eg.com/products/leven-240gb-sata-iii-2-5-inch-ssd-fast-reliable-solid-state-drive",
+   "price": 1999,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "WD Green 480GB SATA III SSD 2.5 Inch – Reliable Solid State Drive",
+   "url": "https://pctech-eg.com/products/wd-green-480gb-sata-iii-ssd-2-5-inch-reliable-solid-state-drive",
+   "price": 3499,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "WD Blue 500GB SATA III SSD 2.5 Inch – High-Performance Solid State Drive",
+   "url": "https://pctech-eg.com/products/wd-blue-500gb-sata-iii-ssd-2-5-inch-high-performance-solid-state-drive",
+   "price": 2999,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "WD Blue 250GB SATA III SSD 2.5 Inch – High-Performance Solid State Drive",
+   "url": "https://pctech-eg.com/products/wd-blue-250gb-sata-iii-ssd-2-5-inch-high-performance-solid-state-drive",
+   "price": 2299,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Apacer 1TB SATA III 2.5 Inch SSD – High-Capacity",
+   "url": "https://pctech-eg.com/products/apacer-1tb-sata-iii-2-5-inch-ssd-high-capacity",
+   "price": 5499,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Samsung 256GB SATA III 2.5 Inch SSD",
+   "url": "https://pctech-eg.com/products/samsung-256gb-sata-iii-2-5-inch-ssd",
+   "price": 2199,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "WD Green 240GB SATA III SSD 2.5 Inch – Reliable Solid State Drive",
+   "url": "https://pctech-eg.com/products/wd-green-240gb-sata-iii-ssd-2-5-inch-reliable-solid-state-drive",
+   "price": 1999,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Lexar NS100 512GB SATA III 2.5 Inch SSD – Fast & Reliable Solid State Drive",
+   "url": "https://pctech-eg.com/products/lexar-ns100-512gb-sata-iii-2-5-inch-ssd-fast-reliable-solid-state-drive",
+   "price": 2999,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "SanDisk 240GB SATA III 2.5 Inch SSD – Reliable Solid State",
+   "url": "https://pctech-eg.com/products/sandisk-240gb-sata-iii-2-5-inch-ssd-reliable-solid-state",
+   "price": 1999,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Samsung 840 PRO 256GB SATA III 2.5 Inch SSD",
+   "url": "https://pctech-eg.com/products/samsung-840-pro-256gb-sata-iii-2-5-inch-ssd",
+   "price": 2299,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Crucial MX500 SATA III 2.5 Inch SSD – High-Performance",
+   "url": "https://pctech-eg.com/products/crucial-mx500-sata-iii-2-5-inch-ssd-high-performance",
+   "price": 2999,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "HZ 1TB SATA III 2.5 Inch SSD – High-Capacity",
+   "url": "https://pctech-eg.com/products/hz-1tb-sata-iii-2-5-inch-ssd-high-capacity",
+   "price": 5499,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Lexar NM620 512GB NVMe M.2 PCIe Gen3 SSD – High-Speed Gaming",
+   "url": "https://pctech-eg.com/products/lexar-nm620-512gb-nvme-m-2-pcie-gen3-ssd-high-speed-gaming",
+   "price": 4399,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Lexar NS100 1TB SATA III 2.5 Inch SSD – High-Capacity",
+   "url": "https://pctech-eg.com/products/lexar-ns100-1tb-sata-iii-2-5-inch-ssd-high-capacity",
+   "price": 5499,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Kingston NV2 1TB NVMe PCIe 4.0 M.2 SSD",
+   "url": "https://pctech-eg.com/products/kingston-nv2-1tb-nvme-pcie-4-0-m-2-ssd",
+   "price": 6749,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "WD Green 1TB SATA III 2.5 Inch SSD – High Capacity",
+   "url": "https://pctech-eg.com/products/wd-green-1tb-sata-iii-2-5-inch-ssd-high-capacity",
+   "price": 5499,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "ADATA LEGEND 800 GOLD 1TB NVMe PCIe Gen4 M.2 SSD",
+   "url": "https://pctech-eg.com/products/adata-legend-800-gold-1tb-nvme-pcie-gen4-m-2-ssd",
+   "price": 6999,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "ASUS Prime 650W 80+ Bronze Power Supply",
+   "url": "https://pctech-eg.com/products/asus-prime-650w-80-bronze-power-supply",
+   "price": 3099,
    "cat": "psu",
    "inStock": false,
    "odd": false
+  },
+  {
+   "name": "ASUS Prime 750W 80+ Bronze Power Supply",
+   "url": "https://pctech-eg.com/products/asus-prime-750w-80-bronze-power-supply",
+   "price": 3649,
+   "cat": "psu",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "GIGABYTE C102 GLASS ICE Mid Tower PC Case",
+   "url": "https://pctech-eg.com/products/gigabyte-c102-glass-ice-mid-tower-pc-case",
+   "price": 2399,
+   "cat": "case",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "WD Blue SN5000 1TB NVMe M.2 SSD",
+   "url": "https://pctech-eg.com/products/wd-blue-sn5000-1tb-nvme-m-2-ssd",
+   "price": 6699,
+   "cat": "ssd",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "AEROCOOL B312F Flow Black Case Combo with 550W 80+ Bronze Power Supply",
+   "url": "https://pctech-eg.com/products/aerocool-b312f-flow-black-case-combo-with-550w-80-bronze-power-supply",
+   "price": 2749,
+   "cat": "psu",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "AEROCOOL B508A Flow Black Case Combo with 650W 80+ Bronze Power Supply",
+   "url": "https://pctech-eg.com/products/aerocool-b508a-flow-black-case-combo-with-650w-80-bronze-power-supply",
+   "price": 3499,
+   "cat": "psu",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "AEROCOOL P500D Black Case Combo with 650W 80+ Bronze Power Supply",
+   "url": "https://pctech-eg.com/products/aerocool-p500d-black-case-combo-with-650w-80-bronze-power-supply",
+   "price": 3699,
+   "cat": "psu",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "AEROCOOL P500A Black Computer Case",
+   "url": "https://pctech-eg.com/products/aerocool-p500a-black-computer-case",
+   "price": 3799,
+   "cat": "case",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "AEROCOOL P500C White Case Combo with 750W 80+ Bronze Power Supply",
+   "url": "https://pctech-eg.com/products/aerocool-p500c-white-case-combo-with-750w-80-bronze-power-supply",
+   "price": 5799,
+   "cat": "psu",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "AEROCOOL Core Plus CPU Air Cooler",
+   "url": "https://pctech-eg.com/products/aerocool-core-plus-cpu-air-cooler",
+   "price": 800,
+   "cat": "cool",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Kingston FURY Beast RGB 32GB DDR5 5600MHz",
+   "url": "https://pctech-eg.com/products/kingston-fury-beast-rgb-32gb-ddr5-5600mhz",
+   "price": 20999,
+   "cat": "ram",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Patriot Viper Elite 5 RGB 16GB DDR5 6000MHz | Tray Version",
+   "url": "https://pctech-eg.com/products/patriot-viper-elite-5-rgb-16gb-ddr5-6000mhz-tray-version",
+   "price": 10999,
+   "cat": "cpu",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "Patriot Viper Elite 5 RGB 32GB DDR5 6000MHz",
+   "url": "https://pctech-eg.com/products/patriot-viper-elite-5-rgb-32gb-ddr5-6000mhz",
+   "price": 26500,
+   "cat": "ram",
+   "inStock": false,
+   "odd": true
   }
  ]
 }
