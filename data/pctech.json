@@ -1,9 +1,17 @@
 {
  "shop": "PC TECH",
  "site": "https://pctech-eg.com",
- "updated": "2026-12-10T05:07:30Z",
+ "updated": "2026-12-11T05:00:45Z",
  "count": 347,
  "items": [
+  {
+   "name": "AMD Ryzen 5 5500 6-Core 3.6GHz AM4 | BOX Version",
+   "url": "https://pctech-eg.com/products/amd-ryzen-5-5500-6-core-3-6ghz-am4-box-version",
+   "price": 4899,
+   "cat": "cpu",
+   "inStock": true,
+   "odd": false
+  },
   {
    "name": "EVGA GeForce RTX 3080 FTW3 ULTRA 10GB | Box Version",
    "url": "https://pctech-eg.com/products/evga-geforce-rtx-3080-ftw3-ultra-10gb-box-version",
@@ -504,14 +512,6 @@
    "name": "AMD Ryzen 5 5600 6-Core 3.5GHz AM4 | MPK Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-5-5600-6-core-3-5ghz-am4-mpk-version",
    "price": 5999,
-   "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "AMD Ryzen 5 5500 6-Core 3.6GHz AM4 | BOX Version",
-   "url": "https://pctech-eg.com/products/amd-ryzen-5-5500-6-core-3-6ghz-am4-box-version",
-   "price": 4699,
    "cat": "cpu",
    "inStock": true,
    "odd": false
