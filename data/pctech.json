@@ -1,8 +1,8 @@
 {
  "shop": "PC TECH",
  "site": "https://pctech-eg.com",
- "updated": "2026-12-18T04:05:36Z",
- "count": 347,
+ "updated": "2026-12-19T03:58:43Z",
+ "count": 348,
  "items": [
   {
    "name": "AMD Ryzen 5 5500 6-Core 3.6GHz AM4 | BOX Version",
@@ -2025,6 +2025,14 @@
    "url": "https://pctech-eg.com/products/gamdias-neso-p1-dual-chamber-full-tower-case",
    "price": 6499,
    "cat": "case",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "ASUS TUF GAMING 850G 80+Gold Power Supply",
+   "url": "https://pctech-eg.com/products/asus-tuf-gaming-850g-80gold-power-supply",
+   "price": 7799,
+   "cat": "psu",
    "inStock": false,
    "odd": false
   },
