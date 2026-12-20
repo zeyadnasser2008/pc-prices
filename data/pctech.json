@@ -1,9 +1,89 @@
 {
  "shop": "PC TECH",
  "site": "https://pctech-eg.com",
- "updated": "2026-12-19T03:58:43Z",
- "count": 348,
+ "updated": "2026-12-20T03:59:28Z",
+ "count": 354,
  "items": [
+  {
+   "name": "MSI GeForce RTX 3050 VENTUS 2X 8G OC | TRAY VERSION",
+   "url": "https://pctech-eg.com/products/msi-ventus-rtx-3050-8gb",
+   "price": 14499,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "ASUS ROG STRIX RTX 2070 8GB | Tray Version",
+   "url": "https://pctech-eg.com/products/asus-rog-strix-rtx-2070-8gb",
+   "price": 13499,
+   "cat": "gpu",
+   "inStock": false,
+   "odd": false
+  },
+  {
+   "name": "MSI GeForce RTX 3070 VENTUS 2X 8GB GDDR6 | Tray Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-ventus-2x-8gb-gddr6-tray-version-2",
+   "price": 19999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "Intel Core i9-14900K 24-Core 6.0GHz LGA1700 | Tray Version",
+   "url": "https://pctech-eg.com/products/intel-core-i9-14900k-24-core-6-0ghz-lga1700-tray-version",
+   "price": 28999,
+   "cat": "cpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "Intel Core i9-13900K 24-Core 5.8GHz LGA1700 | Tray Version",
+   "url": "https://pctech-eg.com/products/intel-core-i9-13900k-24-core-5-8ghz-lga1700-tray-version",
+   "price": 19999,
+   "cat": "cpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "GALAX GeForce RTX 4060 Ti Dual Fan OC 8GB GDDR6 | Tray Version",
+   "url": "https://pctech-eg.com/products/galax-geforce-rtx-4060-ti-dual-fan-oc-8gb-gddr6-tray-version",
+   "price": 23999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "ASUS Prime GeForce RTX 5070 12GB GDDR7 OC | Box Version",
+   "url": "https://pctech-eg.com/products/asus-prime-geforce-rtx-5070-12gb-gddr7-oc-box-version",
+   "price": 52999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "GALAX GeForce RTX 3070 Dual Fan OC 8GB GDDR6 | Tray Version",
+   "url": "https://pctech-eg.com/products/galax-geforce-rtx-3070-dual-fan-oc-8gb-gddr6-tray-version",
+   "price": 19499,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "GIGABYTE GeForce GTX 1080 Ti WINDFORCE OC 11GB | Tray Version",
+   "url": "https://pctech-eg.com/products/gigabyte-gtx-1080-ti-windforce-oc-11gb",
+   "price": 10999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "Palit GamingPro GeForce RTX 3080 Ti 12GB GDDR6X | Tray Version",
+   "url": "https://pctech-eg.com/products/palit-gamingpro-geforce-rtx-3080-ti-12gb-gddr6x-tray-version",
+   "price": 28999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
   {
    "name": "AMD Ryzen 5 5500 6-Core 3.6GHz AM4 | BOX Version",
    "url": "https://pctech-eg.com/products/amd-ryzen-5-5500-6-core-3-6ghz-am4-box-version",
@@ -79,14 +159,6 @@
   {
    "name": "EMTEK Dual Fan GeForce RTX 2070 SUPER 8GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/emtek-dual-fan-rtx-2070-super-8gb",
-   "price": 13499,
-   "cat": "gpu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "ASUS ROG STRIX RTX 2070 8GB | Tray Version",
-   "url": "https://pctech-eg.com/products/asus-rog-strix-rtx-2070-8gb",
    "price": 13499,
    "cat": "gpu",
    "inStock": false,
@@ -757,14 +829,6 @@
    "odd": false
   },
   {
-   "name": "MSI GeForce RTX 3070 VENTUS 2X 8GB GDDR6 | Tray Version",
-   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-ventus-2x-8gb-gddr6-tray-version-2",
-   "price": 17499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "INNO3D RTX 2060 DUAL 2X 6GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/inno3d-rtx-2060-dual-2x-6gb-gddr6-tray-version",
    "price": 9999,
@@ -808,14 +872,6 @@
    "name": "ASRock Taichi X RX 6800 XT 16GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/asrock-taichi-x-rx-6800-xt-16gb-gddr6-tray-version",
    "price": 30999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "MSI GeForce RTX 3050 VENTUS 2X 8G OC | TRAY VERSION",
-   "url": "https://pctech-eg.com/products/msi-ventus-rtx-3050-8gb",
-   "price": 14499,
    "cat": "gpu",
    "inStock": true,
    "odd": false
@@ -2025,14 +2081,6 @@
    "url": "https://pctech-eg.com/products/gamdias-neso-p1-dual-chamber-full-tower-case",
    "price": 6499,
    "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "ASUS TUF GAMING 850G 80+Gold Power Supply",
-   "url": "https://pctech-eg.com/products/asus-tuf-gaming-850g-80gold-power-supply",
-   "price": 7799,
-   "cat": "psu",
    "inStock": false,
    "odd": false
   },
