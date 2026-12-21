@@ -1,8 +1,8 @@
 {
  "shop": "PC TECH",
  "site": "https://pctech-eg.com",
- "updated": "2026-12-20T03:59:28Z",
- "count": 354,
+ "updated": "2026-12-21T04:10:36Z",
+ "count": 358,
  "items": [
   {
    "name": "MSI GeForce RTX 3050 VENTUS 2X 8G OC | TRAY VERSION",
@@ -15,9 +15,9 @@
   {
    "name": "ASUS ROG STRIX RTX 2070 8GB | Tray Version",
    "url": "https://pctech-eg.com/products/asus-rog-strix-rtx-2070-8gb",
-   "price": 13499,
+   "price": 14499,
    "cat": "gpu",
-   "inStock": false,
+   "inStock": true,
    "odd": false
   },
   {
@@ -48,6 +48,38 @@
    "name": "GALAX GeForce RTX 4060 Ti Dual Fan OC 8GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/galax-geforce-rtx-4060-ti-dual-fan-oc-8gb-gddr6-tray-version",
    "price": 23999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "ASUS Dual GeForce RTX 5060 Ti 16GB Graphics Card | Box Version",
+   "url": "https://pctech-eg.com/products/asus-geforce-rtx-5060-ti-16gb-graphics-card-box-version",
+   "price": 47899,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "ASUS Dual RTX 5060 Ti 8GB Graphics Card | Box Version",
+   "url": "https://pctech-eg.com/products/asus-geforce-rtx-5060-ti-8gb-graphics-card-box-version",
+   "price": 34999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "ASUS Dual GeForce RTX 5060 8GB GDDR7 Graphics Card | Box Version",
+   "url": "https://pctech-eg.com/products/asus-geforce-rtx-5060-8gb-gddr7-graphics-card-box-version",
+   "price": 29999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "ASUS Dual Radeon RX 9060 XT 16GB GDDR6 | Box Version",
+   "url": "https://pctech-eg.com/products/asus-radeon-rx-9060-xt-16gb-graphics-card-box-version",
+   "price": 35999,
    "cat": "gpu",
    "inStock": true,
    "odd": false
