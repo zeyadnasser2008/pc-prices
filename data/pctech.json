@@ -1,9 +1,153 @@
 {
  "shop": "PC TECH",
  "site": "https://pctech-eg.com",
- "updated": "2026-12-21T04:10:36Z",
- "count": 358,
+ "updated": "2026-12-22T04:08:06Z",
+ "count": 373,
  "items": [
+  {
+   "name": "EVGA RTX 3060 Ti XC 8GB GDDR6 | Box Version",
+   "url": "https://pctech-eg.com/products/evga-rtx-3060-ti-xc-8gb-gddr6-box-version",
+   "price": 19499,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "MSI GeForce RTX 3060 Ti VENTUS 3X OC 8GB GDDR6 | Box Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3060-ti-ventus-3x-oc-8gb-gddr6-box-version",
+   "price": 19999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "PNY GeForce RTX 3060 Ti XLR8 8GB GDDR6 | Box Version",
+   "url": "https://pctech-eg.com/products/pny-geforce-rtx-3060-ti-xlr8-8gb-gddr6-box-version",
+   "price": 19499,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "EVGA GeForce RTX 3070 XC3 ULTRA 8GB GDDR6 | Box Version",
+   "url": "https://pctech-eg.com/products/evga-geforce-rtx-3070-xc3-ultra-8gb-gddr6-box-version",
+   "price": 21999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "EVGA GeForce RTX 3080 FTW3 ULTRA 10GB | Box Version",
+   "url": "https://pctech-eg.com/products/evga-geforce-rtx-3080-ftw3-ultra-10gb-box-version",
+   "price": 30999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "MSI GeForce RTX 3070 Ti VENTUS 3X OC 8GB GDDR6X | Box Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-ti-ventus-3x-oc-8gb-gddr6x-box-version",
+   "price": 23999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "EVGA GeForce RTX 3070 Ti FTW3 ULTRA 8GB GDDR6X | Box Version",
+   "url": "https://pctech-eg.com/products/evga-geforce-rtx-3070-ti-ftw3-ultra-8gb-gddr6x-box-version",
+   "price": 24999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "MSI GeForce RTX 3070 Ti GAMING X TRIO 8GB GDDR6X | Box Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-ti-gaming-x-trio-8gb-gddr6x-box-version",
+   "price": 25499,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "PNY GeForce RTX 4060 VERTO 8GB GDDR6 | Tray Version",
+   "url": "https://pctech-eg.com/products/pny-geforce-rtx-4060-verto-8gb-gddr6-tray-version",
+   "price": 20499,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "HP OMEN GeForce RTX 4060 Ti 8GB GDDR6 | Tray Version",
+   "url": "https://pctech-eg.com/products/hp-omen-geforce-rtx-4060-ti-8gb-gddr6-tray-version",
+   "price": 23999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "Sapphire NITRO+ AMD Radeon RX 5700 XT 8GB | Tray Version",
+   "url": "https://pctech-eg.com/products/sapphire-nitro-amd-radeon-rx-5700-xt-8gb-tray-version",
+   "price": 12500,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "ZOTAC GAMING GeForce RTX 2070 Twin Fan 8GB | Tray Version",
+   "url": "https://pctech-eg.com/products/zotac-gaming-geforce-rtx-2070-twin-fan-8gb-tray-version",
+   "price": 14500,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "MSI GeForce RTX 2070 Gaming X 8GB GDDR6 | Tray Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-rtx-2070-gaming-x-8gb-gddr6-tray-version",
+   "price": 14500,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "PNY GeForce RTX 2080 XLR8 8GB GDDR6 Dual Fan | Tray Version",
+   "url": "https://pctech-eg.com/products/pny-geforce-rtx-2080-xlr8-8gb-gddr6-dual-fan-tray-version",
+   "price": 16000,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "EVGA GeForce RTX 3060 Ti XC3 ULTRA 8GB GDDR6 | Tray Version",
+   "url": "https://pctech-eg.com/products/evga-geforce-rtx-3060-ti-xc3-ultra-8gb-gddr6-tray-version",
+   "price": 18500,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "GIGABYTE AORUS GeForce RTX 3070 MASTER 8GB  | Tray Version",
+   "url": "https://pctech-eg.com/products/gigabyte-aorus-geforce-rtx-3070-master-8gb-tray-version",
+   "price": 22000,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "MSI GeForce RTX 3070 Gaming Plus Trio 8GB | Tray Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-gaming-plus-trio-8gb-tray-version",
+   "price": 22,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": true
+  },
+  {
+   "name": "MSI GeForce RTX 3070 Gaming X Trio 8GB GDDR6 | Tray Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-gaming-x-trio-8gb-gddr6-tray-version",
+   "price": 21500,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
   {
    "name": "MSI GeForce RTX 3050 VENTUS 2X 8G OC | TRAY VERSION",
    "url": "https://pctech-eg.com/products/msi-ventus-rtx-3050-8gb",
@@ -121,14 +265,6 @@
    "url": "https://pctech-eg.com/products/amd-ryzen-5-5500-6-core-3-6ghz-am4-box-version",
    "price": 4899,
    "cat": "cpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "EVGA GeForce RTX 3080 FTW3 ULTRA 10GB | Box Version",
-   "url": "https://pctech-eg.com/products/evga-geforce-rtx-3080-ftw3-ultra-10gb-box-version",
-   "price": 30999,
-   "cat": "gpu",
    "inStock": true,
    "odd": false
   },
@@ -677,25 +813,9 @@
    "odd": false
   },
   {
-   "name": "EVGA GeForce RTX 3060 Ti XC Gaming 8GB | TRAY VERSION",
-   "url": "https://pctech-eg.com/products/evga-geforce-rtx-3060-ti-xc-gaming-8gb-tray-version",
-   "price": 16499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
    "name": "ASUS TUF Gaming GTX 1660 Super 6GB – Tray Version",
    "url": "https://pctech-eg.com/products/asus-tuf-gaming-gtx-1660-super-6gb",
    "price": 8999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "Palit GeForce RTX 3080 Ti GAMEROCK 12GB | TRAY VERSION",
-   "url": "https://pctech-eg.com/products/palit-geforce-rtx-3080-ti-gamerock-12gb-tray-version",
-   "price": 31999,
    "cat": "gpu",
    "inStock": true,
    "odd": false
