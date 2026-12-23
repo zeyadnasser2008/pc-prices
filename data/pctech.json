@@ -1,21 +1,13 @@
 {
  "shop": "PC TECH",
  "site": "https://pctech-eg.com",
- "updated": "2026-12-22T04:08:06Z",
- "count": 373,
+ "updated": "2026-12-23T04:09:58Z",
+ "count": 380,
  "items": [
   {
-   "name": "EVGA RTX 3060 Ti XC 8GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/products/evga-rtx-3060-ti-xc-8gb-gddr6-box-version",
-   "price": 19499,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "MSI GeForce RTX 3060 Ti VENTUS 3X OC 8GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3060-ti-ventus-3x-oc-8gb-gddr6-box-version",
-   "price": 19999,
+   "name": "GIGABYTE RTX 3080 GAMING OC 10GB GDDR6X | Tray Version",
+   "url": "https://pctech-eg.com/products/gigabyte-rtx-3080-gaming-oc-10gb",
+   "price": 26499,
    "cat": "gpu",
    "inStock": true,
    "odd": false
@@ -29,25 +21,9 @@
    "odd": false
   },
   {
-   "name": "EVGA GeForce RTX 3070 XC3 ULTRA 8GB GDDR6 | Box Version",
-   "url": "https://pctech-eg.com/products/evga-geforce-rtx-3070-xc3-ultra-8gb-gddr6-box-version",
-   "price": 21999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "EVGA GeForce RTX 3080 FTW3 ULTRA 10GB | Box Version",
-   "url": "https://pctech-eg.com/products/evga-geforce-rtx-3080-ftw3-ultra-10gb-box-version",
-   "price": 30999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "MSI GeForce RTX 3070 Ti VENTUS 3X OC 8GB GDDR6X | Box Version",
-   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-ti-ventus-3x-oc-8gb-gddr6x-box-version",
-   "price": 23999,
+   "name": "EVGA RTX 3060 Ti XC 8GB GDDR6 | Box Version",
+   "url": "https://pctech-eg.com/products/evga-rtx-3060-ti-xc-8gb-gddr6-box-version",
+   "price": 19499,
    "cat": "gpu",
    "inStock": true,
    "odd": false
@@ -61,9 +37,97 @@
    "odd": false
   },
   {
+   "name": "MSI GeForce RTX 3070 Ti VENTUS 3X OC 8GB GDDR6X | Box Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-ti-ventus-3x-oc-8gb-gddr6x-box-version",
+   "price": 23999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
    "name": "MSI GeForce RTX 3070 Ti GAMING X TRIO 8GB GDDR6X | Box Version",
    "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-ti-gaming-x-trio-8gb-gddr6x-box-version",
    "price": 25499,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "MSI GeForce RTX 3060 Ti VENTUS 3X OC 8GB GDDR6 | Box Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3060-ti-ventus-3x-oc-8gb-gddr6-box-version",
+   "price": 19999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "MSI GeForce RTX 3070 GAMING Z TRIO 8GB GDDR6 | Box Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-gaming-z-trio-8gb-gddr6-box-version",
+   "price": 21999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "EVGA GeForce RTX 3070 XC3 ULTRA 8GB GDDR6 | Box Version",
+   "url": "https://pctech-eg.com/products/evga-geforce-rtx-3070-xc3-ultra-8gb-gddr6-box-version",
+   "price": 21999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "ZOTAC GAMING GeForce RTX 3050 Twin Edge 6GB GDDR6 | Tray Version",
+   "url": "https://pctech-eg.com/products/zotac-gaming-geforce-rtx-3050-twin-edge-6gb-gddr6-tray-version",
+   "price": 11999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "ASUS Dual AMD Radeon RX 6700 XT OC 12GB GDDR6 | Tray Version",
+   "url": "https://pctech-eg.com/products/asus-dual-amd-radeon-rx-6700-xt-oc-12gb-gddr6-tray-version",
+   "price": 22499,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "XFX SPEEDSTER MERC 319 AMD Radeon RX 6700 XT 12GB | Tray Version",
+   "url": "https://pctech-eg.com/products/xfx-speedster-merc-319-amd-radeon-rx-6700-xt-12gb-tray-version",
+   "price": 22499,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "MSI GeForce GTX 1650 VENTUS 2X 4GB | Tray Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-gtx-1650-ventus-2x-4gb-tray-version",
+   "price": 5999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "MSI GeForce GTX 1060 6GB GDDR5 Dual Fan | Tray Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-gtx-1060-6gb-gddr5-dual-fan-tray-version",
+   "price": 6999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "PNY GeForce GTX 1660 SUPER XLR8 6GB GDDR6 | Tray Version",
+   "url": "https://pctech-eg.com/products/pny-geforce-gtx-1660-super-xlr8-6gb-gddr6-tray-version",
+   "price": 8999,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "EVGA GeForce RTX 3080 FTW3 ULTRA 10GB | Box Version",
+   "url": "https://pctech-eg.com/products/evga-geforce-rtx-3080-ftw3-ultra-10gb-box-version",
+   "price": 30999,
    "cat": "gpu",
    "inStock": true,
    "odd": false
@@ -1024,14 +1088,6 @@
    "name": "ASRock Taichi X RX 6800 XT 16GB GDDR6 | Tray Version",
    "url": "https://pctech-eg.com/products/asrock-taichi-x-rx-6800-xt-16gb-gddr6-tray-version",
    "price": 30999,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": false
-  },
-  {
-   "name": "GIGABYTE RTX 3080 GAMING OC 10GB GDDR6X | Tray Version",
-   "url": "https://pctech-eg.com/products/gigabyte-rtx-3080-gaming-oc-10gb",
-   "price": 26499,
    "cat": "gpu",
    "inStock": true,
    "odd": false
