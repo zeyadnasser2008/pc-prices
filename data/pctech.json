@@ -1,9 +1,57 @@
 {
  "shop": "PC TECH",
  "site": "https://pctech-eg.com",
- "updated": "2026-12-24T04:09:14Z",
- "count": 380,
+ "updated": "2026-12-25T04:10:32Z",
+ "count": 376,
  "items": [
+  {
+   "name": "DeepCool CC560 Mid Tower Case – 4 Pre-Installed LED Fans",
+   "url": "https://pctech-eg.com/products/deepcool-cc560-mid-tower-4-led-fans",
+   "price": 1999,
+   "cat": "case",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "XIGMATEK Amun Micro Tower Case + X-Power 650W PSU",
+   "url": "https://pctech-eg.com/products/xigmatek-amun-650w-micro-tower-case",
+   "price": 2699,
+   "cat": "case",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "Xigmatek Hero II Air ARGB Case + X-Power 600W 80+ PSU",
+   "url": "https://pctech-eg.com/products/xigmatek-hero-ii-air-argb-x-power-600w-80-plus",
+   "price": 3099,
+   "cat": "psu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "AeroCool P500C White V1 Case + AERO BRONZE 750W PSU",
+   "url": "https://pctech-eg.com/products/aerocool-p500c-white-v1-750w-bronze-psu",
+   "price": 5699,
+   "cat": "psu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "AeroCool P500C Black V1 Case + AERO BRONZE 750W PSU",
+   "url": "https://pctech-eg.com/products/aerocool-p500c-black-v1-750w-bronze-psu",
+   "price": 5499,
+   "cat": "psu",
+   "inStock": true,
+   "odd": false
+  },
+  {
+   "name": "MSI GeForce RTX 3070 Gaming Plus Trio 8GB | Tray Version",
+   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-gaming-plus-trio-8gb-tray-version",
+   "price": 21500,
+   "cat": "gpu",
+   "inStock": true,
+   "odd": false
+  },
   {
    "name": "GIGABYTE RTX 3080 GAMING OC 10GB GDDR6X | Tray Version",
    "url": "https://pctech-eg.com/products/gigabyte-rtx-3080-gaming-oc-10gb",
@@ -195,14 +243,6 @@
    "cat": "gpu",
    "inStock": true,
    "odd": false
-  },
-  {
-   "name": "MSI GeForce RTX 3070 Gaming Plus Trio 8GB | Tray Version",
-   "url": "https://pctech-eg.com/products/msi-geforce-rtx-3070-gaming-plus-trio-8gb-tray-version",
-   "price": 22,
-   "cat": "gpu",
-   "inStock": true,
-   "odd": true
   },
   {
    "name": "MSI GeForce RTX 3070 Gaming X Trio 8GB GDDR6 | Tray Version",
@@ -1389,14 +1429,6 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Hero II Air ARGB + X- Power 600W 80+ White Mid Tower Case",
-   "url": "https://pctech-eg.com/products/xigmatek-hero-ii-air-argb-x-power-600w-80-white-mid-tower-case",
-   "price": 3099,
-   "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "XIGMATEK Endorphin Ultra 5-FAN Argb Mid Tower Case With Type-C Port",
    "url": "https://pctech-eg.com/products/xigmatek-endorphin-ultra-5-fan-argb-mid-tower-case-with-type-c-port",
    "price": 3650,
@@ -1621,14 +1653,6 @@
    "odd": false
   },
   {
-   "name": "Xigmatek Hero II 600W Power Supply",
-   "url": "https://pctech-eg.com/products/xigmatek-hero-ii-600w-power-supply",
-   "price": 3199,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "DarkFlash DRX90 650W 80+ Bronze Power Supply",
    "url": "https://pctech-eg.com/products/darkflash-drx90-650w-80-bronze-power-supply",
    "price": 3999,
@@ -1640,30 +1664,6 @@
    "name": "Xigmatek Sky II Wave 550W Power Supply",
    "url": "https://pctech-eg.com/products/xigmatek-sky-ii-wave-550w-power-supply",
    "price": 2649,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xigmatek Sky II 600W Power Supply",
-   "url": "https://pctech-eg.com/products/xigmatek-sky-ii-600w-power-supply",
-   "price": 2849,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xigmatek Osiris 750W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/products/xigmatek-osiris-750w-80-bronze-power-supply",
-   "price": 4299,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "Xigmatek Crystal Storm 750W Bronze Power Supply",
-   "url": "https://pctech-eg.com/products/xigmatek-crystal-storm-750w-bronze-power-supply",
-   "price": 5299,
    "cat": "psu",
    "inStock": false,
    "odd": false
@@ -1720,14 +1720,6 @@
    "name": "AEROCOOL AERO 750W 80+ Bronze Power Supply",
    "url": "https://pctech-eg.com/products/aerocool-aero-750w-80-bronze-power-supply",
    "price": 2499,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "AEROCOOL P500C Black Case Combo with 750W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/products/aerocool-p500c-black-case-combo-with-750w-80-bronze-power-supply",
-   "price": 5499,
    "cat": "psu",
    "inStock": false,
    "odd": false
@@ -2981,34 +2973,10 @@
    "odd": false
   },
   {
-   "name": "AEROCOOL B508A Flow Black Case Combo with 650W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/products/aerocool-b508a-flow-black-case-combo-with-650w-80-bronze-power-supply",
-   "price": 3499,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "AEROCOOL P500D Black Case Combo with 650W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/products/aerocool-p500d-black-case-combo-with-650w-80-bronze-power-supply",
-   "price": 3699,
-   "cat": "psu",
-   "inStock": false,
-   "odd": false
-  },
-  {
    "name": "AEROCOOL P500A Black Computer Case",
    "url": "https://pctech-eg.com/products/aerocool-p500a-black-computer-case",
    "price": 3799,
    "cat": "case",
-   "inStock": false,
-   "odd": false
-  },
-  {
-   "name": "AEROCOOL P500C White Case Combo with 750W 80+ Bronze Power Supply",
-   "url": "https://pctech-eg.com/products/aerocool-p500c-white-case-combo-with-750w-80-bronze-power-supply",
-   "price": 5799,
-   "cat": "psu",
    "inStock": false,
    "odd": false
   },
